@@ -135,7 +135,7 @@ For costs, use our [Thailand trip budget guide]({{ '/travel-tips/thailand/trip-b
 - **Two-tier pricing.** Some attractions charge foreign visitors more than Thai residents. That is normal, so carry some cash.
 - **Dress respectfully at temples:** cover shoulders and knees and remove your shoes where asked.
 - **Be careful with scooters.** Many tourists are injured on rented scooters, and insurance may not cover you without the right license. Use taxis or ride-hailing if unsure.
-- **Watch for scams,** such as a "closed" attraction claimed by a friendly stranger or an overpriced tuk-tuk tour. Use meters or booked fares.
+- **Watch for scams,** such as a "closed" attraction claimed by a friendly stranger or an overpriced tuk-tuk tour. Use meters or booked fares. See our full guide to [common tourist scams in Thailand]({{ '/travel-tips/thailand/common-scams-in-thailand/' | relative_url }}), place by place.
 
 ## Sources and notes
 
