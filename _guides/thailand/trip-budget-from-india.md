@@ -6,15 +6,15 @@ country: thailand
 permalink: /travel-tips/thailand/trip-budget-from-india/
 last_updated: 2026-12-12
 ---
-A 5-day Thailand trip from India can cost anywhere from about **₹30,000 on a tight budget to ₹2.5 lakh or more in comfort per person, including flights**, depending on how you travel. This guide breaks it into flights, daily spending and activities, using baht prices with rupee equivalents so you can plan realistically.
+A trip to Thailand from India can cost anywhere from about **₹3,400 per day on the ground on a tight budget to ₹44,500 or more per day in comfort, plus flights**, depending on how you travel. This guide breaks it into flights, daily spending and activities, using baht prices with rupee equivalents so you can plan realistically.
 
 <div class="key-facts" markdown="1">
 
 ## Quick answer
 
-- **Budget traveler:** about ₹3,400-7,000 per day on the ground, so roughly **₹17,000-35,000 for 5 days**, excluding flights
-- **Mid-range:** about ₹8,100-18,000 per day, roughly **₹40,000-90,000 for 5 days**
-- **Comfort:** about ₹20,800-44,500 per day, roughly **₹1.0-2.2 lakh for 5 days**
+- **Budget traveler:** about ₹3,400-7,000 per day on the ground, excluding flights
+- **Mid-range:** about ₹8,100-18,000 per day
+- **Comfort:** about ₹20,800-44,500 per day
 - **Return flights from India:** commonly around ₹14,000-30,000 depending on city, season and how early you book
 - **Visa:** none needed for Indian tourists (30-day exemption), but you must fill the free online TDAC before you fly
 
@@ -104,7 +104,7 @@ These are approximate 2026 prices from operator listings. Confirm before booking
 
 ## What next
 
-- Plan your days with our [5-day Thailand itinerary]({{ '/destinations/thailand/5-day-itinerary/' | relative_url }})
+- Pick places and activities with our [top places to visit in Thailand]({{ '/destinations/thailand/top-places-to-visit/' | relative_url }})
 - Pick where to go: [top places to visit in Thailand]({{ '/destinations/thailand/top-places-to-visit/' | relative_url }})
 - Add an adventure: [skydiving in Thailand]({{ '/activities/thailand/skydiving-in-thailand/' | relative_url }}) or [scuba diving for beginners]({{ '/activities/thailand/scuba-diving-for-beginners/' | relative_url }})
 
