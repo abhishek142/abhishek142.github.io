@@ -1,0 +1,13 @@
+{%- comment -%}
+  Usage: {% include ad-slot.html slot="1234567890" label="Ad: mid-article" %}
+  - Once AdSense is approved, set adsense_client in _config.yml and paste each ad unit's slot ID here.
+  - Until then (and while show_placeholders is true) a dashed placeholder box is shown.
+{%- endcomment -%}
+{%- if site.adsense_client != "" and site.adsense_client and include.slot != "" and include.slot -%}
+<div class="ad-slot">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsense_client }}" data-ad-slot="{{ include.slot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+{%- elsif site.show_placeholders -%}
+<div class="ad-slot placeholder" role="note">{{ include.label | default: "Ad placeholder" }}</div>
+{%- endif -%}

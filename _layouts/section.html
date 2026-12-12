@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="prose">
+  <h1>{{ page.title }}</h1>
+  {{ content }}
+</div>
+
+{%- assign section_guides = site.guides | where: "section", page.section | sort: "title" -%}
+<h2>All {{ page.title | downcase }}</h2>
+{%- if section_guides.size > 0 %}
+<div class="grid">
+  {% for g in section_guides %}{% include guide-card.html guide=g %}{% endfor %}
+</div>
+{%- else %}
+<p>Guides are on the way. Check back soon.</p>
+{%- endif %}

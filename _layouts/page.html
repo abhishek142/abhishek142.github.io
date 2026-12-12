@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="prose narrow">
+  <h1>{{ page.title }}</h1>
+  {% if page.last_updated %}<p class="meta">Last updated: {{ page.last_updated | date: "%-d %B %Y" }}</p>{% endif %}
+  {{ content }}
+</article>

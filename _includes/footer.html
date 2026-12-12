@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>{{ site.title }}</strong>
+      <p>{{ site.tagline }}.</p>
+    </div>
+    <div>
+      <strong>Explore</strong>
+      <ul>
+        <li><a href="{{ '/destinations/' | relative_url }}">Destinations</a></li>
+        <li><a href="{{ '/activities/' | relative_url }}">Activities</a></li>
+        <li><a href="{{ '/travel-tips/' | relative_url }}">Travel Tips</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>About</strong>
+      <ul>
+        <li><a href="{{ '/about/' | relative_url }}">About us</a></li>
+        <li><a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a></li>
+        <li><a href="{{ '/affiliate-disclosure/' | relative_url }}">Affiliate Disclosure</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. Some links are affiliate links; see our <a href="{{ '/affiliate-disclosure/' | relative_url }}">disclosure</a>. This site gives general information, not professional advice.</p>
+  </div>
+</footer>

@@ -1,0 +1,16 @@
+{%- comment -%}
+  Loads Google AdSense and/or Google Analytics only when you've filled in the IDs in _config.yml.
+  Note: if you use these, your Privacy Policy must (and does) say so. Consider a consent banner for EU/UK visitors.
+{%- endcomment -%}
+{%- if site.adsense_client != "" and site.adsense_client -%}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>
+{%- endif -%}
+{%- if site.ga_measurement_id != "" and site.ga_measurement_id -%}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_measurement_id }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.ga_measurement_id }}');
+</script>
+{%- endif -%}

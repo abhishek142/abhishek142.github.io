@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{%- assign country = site.data.countries | where: "slug", page.country | first -%}
+{%- case page.section -%}
+  {%- when "destinations" -%}{%- assign section_name = "Destinations" -%}
+  {%- when "activities" -%}{%- assign section_name = "Activities" -%}
+  {%- when "travel-tips" -%}{%- assign section_name = "Travel Tips" -%}
+{%- endcase -%}
+
+<article class="prose narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a> &rsaquo;
+    <a href="{{ '/' | append: page.section | append: '/' | relative_url }}">{{ section_name }}</a>
+    {% if country %}&rsaquo; <a href="{{ '/destinations/' | append: country.slug | append: '/' | relative_url }}">{{ country.name }}</a>{% endif %}
+  </nav>
+
+  <h1>{{ page.title }}</h1>
+  <p class="meta">
+    {% if page.last_updated %}Updated {{ page.last_updated | date: "%-d %B %Y" }} &middot; {% endif %}
+    {% assign words = content | number_of_words %}{{ words | divided_by: 200 | plus: 1 }} min read
+  </p>
+
+  <p class="disclosure-note">
+    Some links on this page may be affiliate links. If you book through them we may earn a small commission at no extra cost to you.
+    <a href="{{ '/affiliate-disclosure/' | relative_url }}">Learn more</a>.
+  </p>
+
+  {% include ad-slot.html slot="" label="Ad: top of article" %}
+
+  {{ content }}
+
+  {% include ad-slot.html slot="" label="Ad: end of article" %}
+
+  <p class="small-print">
+    Prices, rules and opening hours change. We re-check this guide regularly, but always confirm the latest details with official sources or the operator before you book.
+  </p>
+</article>
+
+{%- assign related = site.guides | where: "country", page.country | where_exp: "g", "g.url != page.url" -%}
+{%- if related.size > 0 -%}
+<section class="related">
+  <h2>More {{ country.name | default: "travel" }} guides</h2>
+  <div class="grid">
+    {% for g in related limit: 4 %}{% include guide-card.html guide=g %}{% endfor %}
+  </div>
+</section>
+{%- endif -%}

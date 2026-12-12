@@ -1,0 +1,55 @@
+# Central place for all affiliate links.
+# Paste your tracking URL into `url`. While `url` is empty, the link is NOT shown
+# as a link (visitors see plain text), so you never publish dead links.
+#
+# Use in any article:
+#   {% include affiliate-link.html key="hotels" text="Compare hotels in Bangkok" %}
+#   {% include affiliate-box.html key="flights" %}
+
+flights:
+  partner: "Flight search partner (e.g. Travelpayouts / MakeMyTrip)"
+  title: "Find flights from India"
+  blurb: "Compare return fares from your city."
+  url: ""
+
+hotels:
+  partner: "Hotel partner (e.g. Agoda / Booking.com)"
+  title: "Compare hotels and hostels"
+  blurb: "Check prices and free-cancellation options."
+  url: ""
+
+tours:
+  partner: "Activities partner (e.g. Klook / GetYourGuide / Viator)"
+  title: "Book tours and activities"
+  blurb: "Island trips, temple tours and more, with instant confirmation."
+  url: ""
+
+skydive:
+  partner: "Skydive booking link"
+  title: "Check tandem skydive availability"
+  blurb: "See dates and current prices for Pattaya."
+  url: ""
+
+diving:
+  partner: "Dive course booking link"
+  title: "Browse beginner dive courses"
+  blurb: "Compare Open Water and try-dive options in Koh Tao."
+  url: ""
+
+insurance:
+  partner: "Travel insurance partner"
+  title: "Get travel insurance that covers adventure sports"
+  blurb: "Check that skydiving and scuba diving are covered before you buy."
+  url: ""
+
+esim:
+  partner: "eSIM partner (e.g. Airalo)"
+  title: "Get a Thailand eSIM"
+  blurb: "Data on arrival, no queue at the airport SIM counter."
+  url: ""
+
+forex:
+  partner: "Forex card partner"
+  title: "Compare forex cards"
+  blurb: "Lower markups than airport exchange counters."
+  url: ""

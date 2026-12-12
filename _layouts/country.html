@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{%- assign country = site.data.countries | where: "slug", page.country | first -%}
+{%- assign country_guides = site.guides | where: "country", page.country -%}
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a> &rsaquo;
+  <a href="{{ '/destinations/' | relative_url }}">Destinations</a> &rsaquo; {{ country.name }}
+</nav>
+
+<div class="prose">
+  <h1>{{ country.flag }} {{ page.title }}</h1>
+  {{ content }}
+</div>
+
+{%- assign dest = country_guides | where: "section", "destinations" -%}
+{%- assign acts = country_guides | where: "section", "activities" -%}
+{%- assign tips = country_guides | where: "section", "travel-tips" -%}
+
+{% if dest.size > 0 %}
+<h2>Places and itineraries</h2>
+<div class="grid">{% for g in dest %}{% include guide-card.html guide=g %}{% endfor %}</div>
+{% endif %}
+
+{% if acts.size > 0 %}
+<h2>Activities</h2>
+<div class="grid">{% for g in acts %}{% include guide-card.html guide=g %}{% endfor %}</div>
+{% endif %}
+
+{% if tips.size > 0 %}
+<h2>Travel tips</h2>
+<div class="grid">{% for g in tips %}{% include guide-card.html guide=g %}{% endfor %}</div>
+{% endif %}

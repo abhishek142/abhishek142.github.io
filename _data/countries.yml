@@ -1,0 +1,27 @@
+# One entry per country. To add a country:
+#   1. Add an entry here (status: live)
+#   2. Create destinations/<slug>/index.md  (copy the Thailand one)
+#   3. Add guides in _guides/<slug>/ with `country: <slug>` in the front matter
+- slug: thailand
+  name: Thailand
+  flag: "🇹🇭"
+  status: live
+  blurb: Beaches, temples, street food, skydiving and scuba diving - all within a short flight from India.
+
+- slug: vietnam
+  name: Vietnam
+  flag: "🇻🇳"
+  status: planned
+  blurb: Coming soon.
+
+- slug: indonesia
+  name: Bali, Indonesia
+  flag: "🇮🇩"
+  status: planned
+  blurb: Coming soon.
+
+- slug: malaysia
+  name: Malaysia
+  flag: "🇲🇾"
+  status: planned
+  blurb: Coming soon.

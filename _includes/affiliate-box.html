@@ -1,0 +1,26 @@
+{%- comment -%}
+  Call-to-action box. Usage: {% include affiliate-box.html key="flights" %}
+  Optional overrides: title="" blurb="" button=""
+{%- endcomment -%}
+{%- assign aff = site.data.affiliates[include.key] -%}
+{%- if aff -%}
+  {%- assign box_title = include.title | default: aff.title -%}
+  {%- assign box_blurb = include.blurb | default: aff.blurb -%}
+  {%- if aff.url != "" -%}
+<aside class="aff-box">
+  <div>
+    <strong>{{ box_title }}</strong>
+    <p>{{ box_blurb }}</p>
+  </div>
+  <a class="btn" href="{{ aff.url }}" target="_blank" rel="sponsored nofollow noopener">{{ include.button | default: "Check prices" }}</a>
+</aside>
+  {%- elsif site.show_placeholders -%}
+<aside class="aff-box placeholder">
+  <div>
+    <strong>{{ box_title }}</strong>
+    <p>{{ box_blurb }}</p>
+    <p class="small-print">Placeholder: add your <code>{{ include.key }}</code> link in <code>_data/affiliates.yml</code>. This box is hidden from visitors once <code>show_placeholders</code> is false.</p>
+  </div>
+</aside>
+  {%- endif -%}
+{%- endif -%}

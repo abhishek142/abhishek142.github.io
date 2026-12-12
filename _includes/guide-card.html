@@ -1,0 +1,7 @@
+{%- assign g = include.guide -%}
+{%- assign gc = site.data.countries | where: "slug", g.country | first -%}
+<a class="card" href="{{ g.url | relative_url }}">
+  <span class="tag">{% if gc %}{{ gc.flag }} {{ gc.name }} &middot; {% endif %}{{ g.section | replace: "-", " " | capitalize }}</span>
+  <h3>{{ g.title }}</h3>
+  <p>{{ g.description }}</p>
+</a>

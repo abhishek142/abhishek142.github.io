@@ -1,0 +1,6 @@
+{%- comment -%}
+  Inline affiliate link. Usage: {% include affiliate-link.html key="hotels" text="compare hotels" %}
+  Links are defined in _data/affiliates.yml. With no URL set, only the plain text is shown.
+{%- endcomment -%}
+{%- assign aff = site.data.affiliates[include.key] -%}
+{%- if aff and aff.url != "" -%}<a href="{{ aff.url }}" target="_blank" rel="sponsored nofollow noopener">{{ include.text }}</a>{%- elsif site.show_placeholders -%}<span class="aff-placeholder" title="Affiliate link placeholder: {{ include.key }}">{{ include.text }}</span>{%- else -%}{{ include.text }}{%- endif -%}

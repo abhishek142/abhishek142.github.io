@@ -1,0 +1,109 @@
+---
+title: "Top Places to Visit in Thailand: A Guide for Indian Travelers"
+description: "The best places to visit in Thailand for first-timers from India - Bangkok, Pattaya, Chiang Mai, Phuket, Krabi and more - with best months, ideal trip length and budget tips for each."
+section: destinations
+country: thailand
+permalink: /destinations/thailand/top-places-to-visit/
+last_updated: 2026-12-12
+---
+Thailand packs city temples, mountain towns, rainforest and some of Asia's most popular beaches into a country you can cross in a short flight. This guide helps you decide where to go based on how many days you have and what you enjoy.
+
+<div class="key-facts" markdown="1">
+
+## Quick picks
+
+- **First trip, 5-6 days:** Bangkok plus Pattaya (easy to combine, and the base for skydiving)
+- **Beach and islands, 6-8 days:** Bangkok plus Phuket or Krabi
+- **Culture and nature, 7-9 days:** Bangkok plus Chiang Mai and Chiang Rai
+- **Scuba diving:** add Koh Tao (needs 7-9 days in total)
+
+</div>
+
+## Which place when? A quick comparison
+
+| Place | Best for | Ideal days | Best months |
+|---|---|---|---|
+| Bangkok | Temples, food, shopping, nightlife | 2-3 | Nov-Feb |
+| Pattaya and Koh Larn | Easy beach break, skydiving, families | 1-2 | Nov-Apr |
+| Chiang Mai | Old-city temples, culture, food | 2-3 | Nov-Feb |
+| Phuket | Beaches, island tours, nightlife | 3-4 | Nov-Apr |
+| Krabi and Railay | Limestone cliffs, island hopping | 2-3 | Nov-Apr |
+| Koh Tao | Learning to scuba dive | 3-4 | Roughly Mar-Sep |
+
+Months are general guides. Weather varies by year and coast, so check a forecast before you book.
+
+{% include ad-slot.html slot="" label="Ad: mid-article" %}
+
+## 1. Bangkok
+
+Thailand's capital is where most trips start. Highlights include the **Grand Palace and Wat Phra Kaew** (foreign visitors pay around ฿500, and the dress code is strict: cover shoulders and knees), **Wat Pho** with its giant reclining Buddha, and **Wat Arun** on the river. Take a Chao Phraya river boat, eat your way through Yaowarat (Chinatown), and shop at **Chatuchak Weekend Market** (open mainly Saturday and Sunday).
+
+*Good to know for Indian visitors:* the Pahurat district (Little India) has Indian restaurants and shops, and plenty of vegetarian food is available across the city.
+
+**Budget tip:** use the BTS and MRT instead of taxis, and stay near a station.
+
+## 2. Ayutthaya (day trip from Bangkok)
+
+The ruins of Thailand's former capital are a UNESCO World Heritage Site, around one to one-and-a-half hours from Bangkok. Trains are very cheap, and you can rent a bicycle or hire a tuk-tuk to cover the temple ruins. Go early to beat the heat.
+
+## 3. Pattaya and Koh Larn
+
+Pattaya is about two hours from Bangkok and is often paired with it on short trips. Beyond the nightlife, you can visit the Sanctuary of Truth wooden temple, take a cheap ferry or speedboat to **Koh Larn** island for beaches, and try **tandem skydiving** from nearby dropzones. See our [skydiving guide]({{ '/activities/thailand/skydiving-in-thailand/' | relative_url }}). It suits first-timers and families who want a beach without the cost and travel time of the far south.
+
+## 4. Kanchanaburi
+
+About two to three hours west of Bangkok, Kanchanaburi is known for the bridge over the River Kwai, the WWII museums and **Erawan National Park** with its tiered waterfalls (national park fees for foreigners are around ฿300). Allow an overnight stay if you can.
+
+## 5. Chiang Mai
+
+The main city of the north has a walled old city with dozens of temples, a famous night bazaar, cooking classes and **Doi Suthep** temple on a mountain above the city. If you visit elephants, choose a sanctuary that does not offer riding. Note that from roughly February to April, crop burning can cause heavy haze, so aim for November to January if you can.
+
+## 6. Chiang Rai
+
+Around three to four hours from Chiang Mai, Chiang Rai is known for the striking white **Wat Rong Khun (White Temple)**, the Blue Temple and the Black House museum. Many visitors do it as a long day trip or an overnight stop.
+
+## 7. Phuket
+
+Thailand's biggest island has something for everyone: **Patong** for nightlife and crowds, quieter beaches such as Kata and Karon, the colourful **Old Town**, the Big Buddha viewpoint, and boat trips to **Phang Nga Bay**. It is also a base for island hopping and diving. Expect higher prices than on the mainland, especially from November to February.
+
+## 8. Krabi and Railay
+
+Krabi is known for dramatic limestone cliffs and clear water. **Ao Nang** is the main base, **Railay** (reached only by boat) is famous for rock climbing and beaches, and the four-island and Hong Islands tours are popular day trips. It is calmer than Phuket and a good fit for couples and nature lovers.
+
+## 9. Koh Phi Phi
+
+Famous for its scenery and Maya Bay, Phi Phi is usually visited as a day trip from Phuket or Krabi. Visitor numbers at Maya Bay have been restricted since it reopened, so check current rules and book a reputable tour.
+
+## 10. Koh Tao, Koh Samui and Koh Phangan (Gulf islands)
+
+**Koh Tao** is the budget capital of learning to scuba dive. See our [scuba diving guide for beginners]({{ '/activities/thailand/scuba-diving-for-beginners/' | relative_url }}). **Koh Samui** is larger, with resorts and an airport, and **Koh Phangan** is known for its monthly Full Moon Party, which is busy and not for everyone. The Gulf islands have a different weather pattern from Phuket and Krabi, so check the season for the coast you are choosing.
+
+{% include affiliate-box.html key="tours" %}
+
+## 11. Khao Sok National Park
+
+For nature lovers, Khao Sok offers rainforest trekking and stays on the floating bungalows of **Cheow Lan Lake**. It is typically reached from Phuket, Krabi or Surat Thani by road.
+
+## How to choose
+
+- **3 days or fewer:** stay in Bangkok, with one day trip to Ayutthaya.
+- **5 days:** Bangkok and Pattaya. See our [5-day itinerary]({{ '/destinations/thailand/5-day-itinerary/' | relative_url }}).
+- **7-8 days:** Bangkok plus one region (north, Phuket/Krabi, or Koh Tao).
+- **10+ days:** two regions, but remember each domestic transfer costs time and money.
+
+For costs, use our [Thailand trip budget guide]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }}).
+
+{% include affiliate-box.html key="hotels" %}
+
+## Safety and planning notes
+
+- **Check official advisories.** Before you travel, review current advisories from the Ministry of External Affairs (India) and the Thai authorities, especially for border areas and far-southern provinces.
+- **Two-tier pricing.** Some attractions charge foreign visitors more than Thai residents. That is normal, so carry some cash.
+- **Dress respectfully at temples:** cover shoulders and knees and remove your shoes where asked.
+- **Be careful with scooters.** Many tourists are injured on rented scooters, and insurance may not cover you without the right license. Use taxis or ride-hailing if unsure.
+- **Watch for scams,** such as a "closed" attraction claimed by a friendly stranger or an overpriced tuk-tuk tour. Use meters or booked fares.
+
+## Sources and notes
+
+- Entry fees and opening conditions change. Always verify on the official attraction website or with your hotel before you go.
+- Visa and entry rules are covered in our [budget guide]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }}#visa-and-entry-rules).
