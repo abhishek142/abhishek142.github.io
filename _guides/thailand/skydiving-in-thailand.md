@@ -84,7 +84,7 @@ Jumps run most of the year, but **November to April** has the clearest skies and
 
 ## Fitting it into your trip
 
-Pattaya works well as a 1-2 night stop between Bangkok days. See where the skydive fits in our [5-day Thailand itinerary]({{ '/destinations/thailand/5-day-itinerary/' | relative_url }}), and check the full [trip budget]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }}) to plan the cost.
+Pattaya works well as a 1-2 night stop between Bangkok days. See our [top places to visit in Thailand]({{ '/destinations/thailand/top-places-to-visit/' | relative_url }}) for what else to do nearby, and check the full [trip budget]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }}) to plan the cost.
 
 {% include affiliate-box.html key="hotels" %}
 
