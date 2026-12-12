@@ -1,0 +1,56 @@
+# ------------------------------------------------------------
+# Site settings. Edit the values marked CHANGE ME, then commit.
+# ------------------------------------------------------------
+title: Backpack Bharat                       # CHANGE ME (working name)
+tagline: Budget and adventure travel guides for Indian travelers
+description: Practical, honest travel guides for Indian travelers - visas, itineraries, real costs in rupees, and adventure activities like skydiving and scuba diving.
+lang: en-IN
+author: Backpack Bharat Team                 # CHANGE ME
+
+# If your repo is named <username>.github.io, leave baseurl empty.
+# (Repo named abhishek142.github.io => keep baseurl empty. A custom domain also needs an empty baseurl.)
+url: "https://abhishek142.github.io"      # switch to "https://backpackbharat.in" once you own and connect the domain
+baseurl: ""
+
+# Contact address shown on About / Privacy pages
+contact_email: "hello@example.com"           # CHANGE ME BEFORE PUBLISHING (shown on About/Privacy pages)
+
+# ---------------- Monetization switches ----------------
+# Google AdSense: leave blank until your site is approved.
+# Example: adsense_client: "ca-pub-1234567890123456"
+adsense_client: ""
+
+# Show dashed "Ad goes here" / "Affiliate link goes here" boxes while building.
+# Set to false before you launch publicly.
+show_placeholders: true
+
+# Optional analytics (Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX")
+ga_measurement_id: ""
+
+# ---------------- Build settings ----------------
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  guides:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: guides
+    values:
+      layout: guide
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

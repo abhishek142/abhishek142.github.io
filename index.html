@@ -1,0 +1,60 @@
+---
+layout: default
+description: Practical budget and adventure travel guides for Indian travelers - visas, itineraries, real costs in rupees, skydiving, scuba diving and more. Starting with Thailand.
+---
+<section class="hero">
+  <h1>Travel the world on an Indian budget</h1>
+  <p>Honest guides with real costs in rupees, visa rules for Indian passports, ready-made itineraries, and the adventure activities worth your money. We're starting with Thailand.</p>
+  <a class="btn" href="{{ '/destinations/thailand/' | relative_url }}">Explore Thailand</a>
+  <a class="btn ghost" href="{{ '/travel-tips/' | relative_url }}">Travel tips</a>
+</section>
+
+<h2>Browse by topic</h2>
+<div class="grid">
+  <a class="card" href="{{ '/destinations/' | relative_url }}">
+    <span class="tag">Destinations</span>
+    <h3>Where to go</h3>
+    <p>Country guides, top places and day-by-day itineraries.</p>
+  </a>
+  <a class="card" href="{{ '/activities/' | relative_url }}">
+    <span class="tag">Activities</span>
+    <h3>What to do</h3>
+    <p>Skydiving, scuba diving and other adventures, with prices and safety notes.</p>
+  </a>
+  <a class="card" href="{{ '/travel-tips/' | relative_url }}">
+    <span class="tag">Travel Tips</span>
+    <h3>How to plan</h3>
+    <p>Budgets, visas, money and the practical stuff Indian travelers ask about.</p>
+  </a>
+</div>
+
+{% include ad-slot.html slot="" label="Ad: homepage" %}
+
+{%- assign latest = site.guides | sort: "last_updated" | reverse -%}
+<div class="section-head">
+  <h2>Latest guides</h2>
+  <a href="{{ '/destinations/thailand/' | relative_url }}">All Thailand guides &rarr;</a>
+</div>
+<div class="grid">
+  {% for g in latest limit: 6 %}{% include guide-card.html guide=g %}{% endfor %}
+</div>
+
+<h2>Countries</h2>
+<p>We add one country at a time and go deep on each.</p>
+<div class="grid">
+  {% for c in site.data.countries %}
+    {% if c.status == "live" %}
+    <a class="card" href="{{ '/destinations/' | append: c.slug | append: '/' | relative_url }}">
+      <span class="tag">Live now</span>
+      <h3>{{ c.flag }} {{ c.name }}</h3>
+      <p>{{ c.blurb }}</p>
+    </a>
+    {% else %}
+    <div class="card planned">
+      <span class="tag">Coming soon</span>
+      <h3>{{ c.flag }} {{ c.name }}</h3>
+      <p>{{ c.blurb }}</p>
+    </div>
+    {% endif %}
+  {% endfor %}
+</div>
