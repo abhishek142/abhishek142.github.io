@@ -13,6 +13,10 @@ last_updated: 2026-12-12
 - **No extra cost to you.** The price you see is the same whether or not you use our link. In some cases partners offer our readers a small discount.
 - **Advertising.** We may also show ads from advertising networks such as Google AdSense. These help fund the site. Advertisers do not influence our guides.
 
+## Travelpayouts
+
+Many of our affiliate links are managed through Travelpayouts, an affiliate network that works with partners such as Booking.com, GetYourGuide and Klook. This site loads a Travelpayouts script so that qualifying links can be tracked and turned into affiliate links. Details on how it handles data are in our [Privacy Policy]({{ '/privacy-policy/' | relative_url }}).
+
 ## Our editorial promise
 
 - We recommend things because they are useful for Indian travelers, not because they pay more.
