@@ -87,7 +87,7 @@ Conditions vary year to year, so ask your school about current visibility and se
 
 ## Getting to Koh Tao
 
-There is no airport on Koh Tao. Most travelers go from Bangkok to Chumphon by train, bus or plane, then take a ferry (roughly 1.5-2 hours), or fly to Koh Samui or Surat Thani and take a ferry. Many agents sell combined bus-or-train-plus-ferry tickets. Allow roughly 8-12 hours door to door from Bangkok, so Koh Tao works best with at least 7-9 days in Thailand, not in a 5-day trip.
+There is no airport on Koh Tao. Most travelers go from Bangkok to Chumphon by train, bus or plane, then take a ferry (roughly 1.5-2 hours), or fly to Koh Samui or Surat Thani and take a ferry. Many agents sell combined bus-or-train-plus-ferry tickets. Allow roughly 8-12 hours door to door from Bangkok, so Koh Tao works best as a dedicated stop rather than a quick add-on to a short trip.
 
 {% include affiliate-box.html key="hotels" %}
 
@@ -98,7 +98,7 @@ There is no airport on Koh Tao. Most travelers go from Bangkok to Chumphon by tr
 - **Day 3:** more open-water dives and skills
 - **Day 4:** final dive, exam, and certification, then celebrate on the beach
 
-For the full costs, see our [Thailand trip budget]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }}). If you only have 5 days, the [5-day itinerary]({{ '/destinations/thailand/5-day-itinerary/' | relative_url }}) is built around Bangkok and Pattaya.
+For the full costs, see our [Thailand trip budget]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }}). For more places and things to do, see our [top places to visit in Thailand]({{ '/destinations/thailand/top-places-to-visit/' | relative_url }}).
 
 ## Frequently asked questions
 
