@@ -5,10 +5,7 @@ permalink: /about/
 description: Who runs this site, what we cover, and how we keep our travel guides accurate and independent.
 last_updated: 2026-12-12
 ---
-<!--
-  PERSONALISE THIS PAGE: add a short, true introduction about who you are and why you travel.
-  Readers (and ad networks) trust sites with a real human behind them. Don't invent credentials.
--->
+**Why this site exists.** Backpack Bharat is a research-first guide, not a travel diary. We do not claim to have visited every place we write about. Instead, we collect current prices, visa rules and safety information from official and operator sources, cross-check them, and show the sources and the last-updated date on every guide, so you can verify anything before you book.
 
 {{ site.title }} publishes practical travel guides for Indian travelers who want to see the world without overspending. We focus on the questions that matter before you book: what a trip really costs in rupees, what the visa and entry rules are for an Indian passport, how to plan your days, and which adventure activities are worth the money.
 
