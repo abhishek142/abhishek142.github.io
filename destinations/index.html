@@ -1,0 +1,25 @@
+---
+layout: section
+title: Destinations
+section: destinations
+description: Country guides for Indian travelers - top places, itineraries, and what to expect.
+permalink: /destinations/
+---
+<p>Pick a country to see its full set of guides. We add one country at a time and go deep on each.</p>
+<div class="grid">
+  {% for c in site.data.countries %}
+    {% if c.status == "live" %}
+    <a class="card" href="{{ '/destinations/' | append: c.slug | append: '/' | relative_url }}">
+      <span class="tag">Live now</span>
+      <h3>{{ c.flag }} {{ c.name }}</h3>
+      <p>{{ c.blurb }}</p>
+    </a>
+    {% else %}
+    <div class="card planned">
+      <span class="tag">Coming soon</span>
+      <h3>{{ c.flag }} {{ c.name }}</h3>
+      <p>{{ c.blurb }}</p>
+    </div>
+    {% endif %}
+  {% endfor %}
+</div>
