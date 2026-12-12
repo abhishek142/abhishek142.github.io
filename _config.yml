@@ -13,7 +13,7 @@ url: "https://abhishek142.github.io"      # switch to "https://backpackbharat.in
 baseurl: ""
 
 # Contact address shown on About / Privacy pages
-contact_email: "hello@example.com"           # CHANGE ME BEFORE PUBLISHING (shown on About/Privacy pages)
+contact_email: "bharatbackpack@gmail.com"           # CHANGE ME BEFORE PUBLISHING (shown on About/Privacy pages)
 
 # ---------------- Monetization switches ----------------
 # Google AdSense: leave blank until your site is approved.
@@ -22,7 +22,7 @@ adsense_client: ""
 
 # Show dashed "Ad goes here" / "Affiliate link goes here" boxes while building.
 # Set to false before you launch publicly.
-show_placeholders: true
+show_placeholders: false
 
 # Optional analytics (Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX")
 ga_measurement_id: ""
