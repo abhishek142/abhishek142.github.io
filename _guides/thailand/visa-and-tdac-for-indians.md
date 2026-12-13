@@ -111,6 +111,7 @@ If you plan to hop between countries and come back, check the current rules for 
 
 - Plan your money: [Thailand trip budget from India]({{ '/travel-tips/thailand/trip-budget-from-india/' | relative_url }})
 - Stay safe: [Common scams in Thailand]({{ '/travel-tips/thailand/common-scams-in-thailand/' | relative_url }})
+- Emergencies: [Emergency numbers and what to do if you lose your passport, phone or wallet]({{ '/travel-tips/thailand/emergency-numbers-and-lost-passport-phone-wallet/' | relative_url }})
 - Where to go: [Top places to visit in Thailand]({{ '/destinations/thailand/top-places-to-visit/' | relative_url }})
 
 {% include affiliate-box.html key="flights" %}

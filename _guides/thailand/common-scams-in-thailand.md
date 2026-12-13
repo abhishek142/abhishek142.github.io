@@ -83,6 +83,8 @@ The gem-store and tailor detours also happen in Chiang Mai, usually starting wit
 5. **Contact the Indian Embassy in Bangkok** if your passport is lost or taken, or if you face serious trouble.
 6. **Keep your travel insurance documents ready,** and file a report with the police if you plan to claim.
 
+For the full list of numbers and a step-by-step plan for a lost passport, phone or wallet, see [Thailand emergency numbers and what to do if you lose your passport, phone or wallet]({{ '/travel-tips/thailand/emergency-numbers-and-lost-passport-phone-wallet/' | relative_url }}).
+
 ## Sources and notes
 
 - Government travel advice and reporting pages are a good place to check the latest emergency numbers: the UK FCDO [Thailand travel advice](https://www.gov.uk/foreign-travel-advice/thailand), the Irish Department of Foreign Affairs advice for Thailand, and the New Zealand embassy's page on scams in Thailand.
