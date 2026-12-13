@@ -1,7 +1,15 @@
 {%- assign g = include.guide -%}
 {%- assign gc = site.data.countries | where: "slug", g.country | first -%}
-<a class="card" href="{{ g.url | relative_url }}">
-  <span class="tag">{% if gc %}{{ gc.flag }} {{ gc.name }} &middot; {% endif %}{{ g.section | replace: "-", " " | capitalize }}</span>
-  <h3>{{ g.title }}</h3>
-  <p>{{ g.description }}</p>
+{%- case g.section -%}
+  {%- when "destinations" -%}{%- assign emoji = "🗺️" -%}
+  {%- when "activities" -%}{%- assign emoji = "🪂" -%}
+  {%- else -%}{%- assign emoji = "💡" -%}
+{%- endcase -%}
+<a class="card guide-card sec-{{ g.section }}" href="{{ g.url | relative_url }}">
+  <span class="band"><span>{% if gc %}{{ gc.flag }} {{ gc.name }} &middot; {% endif %}{{ g.section | replace: "-", " " }}</span><span class="em" aria-hidden="true">{{ emoji }}</span></span>
+  <span class="body">
+    <h3>{{ g.title }}</h3>
+    <p>{{ g.description }}</p>
+    <span class="meta">{{ g.content | number_of_words | divided_by: 200 | plus: 1 | floor }} min read</span>
+  </span>
 </a>

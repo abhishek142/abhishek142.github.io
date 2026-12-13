@@ -41,6 +41,10 @@ Some links on this site are affiliate links. If you click one and make a booking
 
 This site uses a script from Travelpayouts, an affiliate network, to help turn some plain links to travel partners (such as Booking.com, GetYourGuide and Klook) into affiliate links. The script may set cookies or use similar technologies to recognise that a visit came from this site, and it may process technical data such as your IP address and browser details. We do not receive your personal data from it. See the [Travelpayouts privacy policy](https://www.travelpayouts.com/privacy-policy/) for details.
 
+## Animation library
+
+To power small animations, our pages load the open-source GSAP library from the jsDelivr content delivery network (cdn.jsdelivr.net). When your browser fetches it, jsDelivr may receive your IP address and browser details, as with any file served from a CDN. We do not send them anything else.
+
 ## Third-party links
 
 Our guides link to official government sites, tour operators, booking platforms and other websites. We are not responsible for their content or privacy practices. Please read their policies.

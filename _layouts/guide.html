@@ -9,17 +9,18 @@ layout: default
 {%- endcase -%}
 
 <article class="prose narrow">
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/' | relative_url }}">Home</a> &rsaquo;
-    <a href="{{ '/' | append: page.section | append: '/' | relative_url }}">{{ section_name }}</a>
-    {% if country %}&rsaquo; <a href="{{ '/destinations/' | append: country.slug | append: '/' | relative_url }}">{{ country.name }}</a>{% endif %}
-  </nav>
-
-  <h1>{{ page.title }}</h1>
-  <p class="meta">
-    {% if page.last_updated %}Updated {{ page.last_updated | date: "%-d %B %Y" }} &middot; {% endif %}
-    {% assign words = content | number_of_words %}{{ words | divided_by: 200 | plus: 1 }} min read
-  </p>
+  <header class="guide-head sec-{{ page.section }}">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a> &rsaquo;
+      <a href="{{ '/' | append: page.section | append: '/' | relative_url }}">{{ section_name }}</a>
+      {% if country %}&rsaquo; <a href="{{ '/destinations/' | append: country.slug | append: '/' | relative_url }}">{{ country.name }}</a>{% endif %}
+    </nav>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">
+      {% if page.last_updated %}Updated {{ page.last_updated | date: "%-d %B %Y" }} &middot; {% endif %}
+      {% assign words = content | number_of_words %}{{ words | divided_by: 200 | plus: 1 | floor }} min read
+    </p>
+  </header>
 
   <p class="disclosure-note">
     Some links on this page may be affiliate links. If you book through them we may earn a small commission at no extra cost to you.

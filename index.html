@@ -2,59 +2,127 @@
 layout: default
 description: Practical budget and adventure travel guides for Indian travelers - visas, itineraries, real costs in rupees, skydiving, scuba diving and more. Starting with Thailand.
 ---
-<section class="hero">
-  <h1>Travel the world on an Indian budget</h1>
-  <p>Honest guides with real costs in rupees, visa rules for Indian passports, ready-made itineraries, and the adventure activities worth your money. We're starting with Thailand.</p>
-  <a class="btn" href="{{ '/destinations/thailand/' | relative_url }}">Explore Thailand</a>
-  <a class="btn ghost" href="{{ '/travel-tips/' | relative_url }}">Travel tips</a>
+{%- assign live_countries = site.data.countries | where: "status", "live" -%}
+{%- assign planned_countries = site.data.countries | where: "status", "planned" -%}
+
+<section class="hero-home" data-hero>
+  <svg class="hero-art" viewBox="0 0 800 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <g class="sun-g">
+      <circle class="sun-halo" cx="640" cy="190" r="118" fill="#ffd166" opacity=".22"/>
+      <circle class="sun" cx="640" cy="190" r="72" fill="#ffd166"/>
+    </g>
+    <g class="cloud cloud-a" fill="#fff" opacity=".55"><ellipse cx="520" cy="110" rx="46" ry="14"/><ellipse cx="548" cy="98" rx="30" ry="14"/><ellipse cx="494" cy="100" rx="24" ry="11"/></g>
+    <g class="cloud cloud-b" fill="#fff" opacity=".4"><ellipse cx="230" cy="70" rx="40" ry="12"/><ellipse cx="256" cy="60" rx="26" ry="12"/></g>
+    <path id="flightPath" d="M30 330 C 200 130, 430 70, 770 215" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round"/>
+    <g id="plane"><path d="M0 0 L26 -9 L0 -18 L7 -9 Z" fill="#fff" transform="translate(-13 9)"/></g>
+    <path class="wave wave-a" d="M-60 440 C 60 410, 160 470, 280 440 S 500 410, 620 445 S 800 470, 900 440 V 520 H -60 Z" fill="#fff" opacity=".16"/>
+    <path class="wave wave-b" d="M-60 468 C 70 440, 190 492, 320 466 S 540 440, 660 470 S 820 490, 900 466 V 520 H -60 Z" fill="#fff" opacity=".24"/>
+  </svg>
+  <div class="hero-inner">
+    <p class="eyebrow" data-hero-in>Travel guides for Indian passport holders</p>
+    <h1 class="hero-title" data-split>Travel the world on an <em>Indian budget</em></h1>
+    <p class="hero-sub" data-hero-in>Honest guides with real costs in rupees, visa rules for Indian passports, and the adventures worth your money. We're starting with Thailand.</p>
+    <div class="hero-cta" data-hero-in>
+      <a class="btn" href="{{ '/destinations/thailand/' | relative_url }}">Explore Thailand</a>
+      <a class="btn ghost" href="{{ '/travel-tips/' | relative_url }}">Travel tips</a>
+    </div>
+    <ul class="hero-stats">
+      <li data-hero-in><b data-count="{{ site.guides.size }}">{{ site.guides.size }}</b><span>in-depth guides</span></li>
+      <li data-hero-in><b data-count="{{ live_countries.size }}">{{ live_countries.size }}</b><span>country live now</span></li>
+      <li data-hero-in><b data-count="{{ planned_countries.size }}">{{ planned_countries.size }}</b><span>more coming soon</span></li>
+    </ul>
+  </div>
 </section>
 
-<h2>Browse by topic</h2>
-<div class="grid">
-  <a class="card" href="{{ '/destinations/' | relative_url }}">
-    <span class="tag">Destinations</span>
-    <h3>Where to go</h3>
-    <p>Country guides, top places and day-by-day itineraries.</p>
-  </a>
-  <a class="card" href="{{ '/activities/' | relative_url }}">
-    <span class="tag">Activities</span>
-    <h3>What to do</h3>
-    <p>Skydiving, scuba diving and other adventures, with prices and safety notes.</p>
-  </a>
-  <a class="card" href="{{ '/travel-tips/' | relative_url }}">
-    <span class="tag">Travel Tips</span>
-    <h3>How to plan</h3>
-    <p>Budgets, visas, money and the practical stuff Indian travelers ask about.</p>
-  </a>
-</div>
+<section class="section" data-reveal>
+  <h2 class="section-title">Start with what you <em>need</em></h2>
+  <p class="section-sub">Pick a topic and jump straight to the guides.</p>
+  <div class="grid" data-stagger>
+    <a class="card topic-card t-dest" href="{{ '/destinations/' | relative_url }}">
+      <span class="icon" aria-hidden="true">🗺️</span>
+      <span class="tag">Destinations</span>
+      <h3>Where to go</h3>
+      <p>Country guides, top places and what to do in each.</p>
+    </a>
+    <a class="card topic-card t-act" href="{{ '/activities/' | relative_url }}">
+      <span class="icon" aria-hidden="true">🪂</span>
+      <span class="tag">Activities</span>
+      <h3>What to do</h3>
+      <p>Skydiving, scuba diving and other adventures, with prices and safety notes.</p>
+    </a>
+    <a class="card topic-card t-tips" href="{{ '/travel-tips/' | relative_url }}">
+      <span class="icon" aria-hidden="true">💡</span>
+      <span class="tag">Travel Tips</span>
+      <h3>How to plan</h3>
+      <p>Budgets, visas, money, scams and the practical stuff Indian travelers ask about.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section" data-reveal>
+  <div class="feature">
+    <div>
+      <span class="tag">Now live &middot; 🇹🇭 Thailand</span>
+      <h2>Thailand, planned the smart way</h2>
+      <p>Costs in rupees, entry rules for Indian passports, top places, skydiving, scuba diving and the scams to avoid.</p>
+      <div class="feature-links">
+        <a class="btn" href="{{ '/destinations/thailand/' | relative_url }}">See all Thailand guides</a>
+      </div>
+    </div>
+    <ul class="chips" aria-label="Popular places in Thailand">
+      <li><a href="{{ '/destinations/thailand/top-places-to-visit/' | relative_url }}">Bangkok</a></li>
+      <li><a href="{{ '/destinations/thailand/top-places-to-visit/' | relative_url }}">Pattaya</a></li>
+      <li><a href="{{ '/destinations/thailand/top-places-to-visit/' | relative_url }}">Chiang Mai</a></li>
+      <li><a href="{{ '/destinations/thailand/top-places-to-visit/' | relative_url }}">Phuket</a></li>
+      <li><a href="{{ '/destinations/thailand/top-places-to-visit/' | relative_url }}">Krabi</a></li>
+      <li><a href="{{ '/activities/thailand/scuba-diving-for-beginners/' | relative_url }}">Koh Tao diving</a></li>
+      <li><a href="{{ '/activities/thailand/skydiving-in-thailand/' | relative_url }}">Skydiving</a></li>
+      <li><a href="{{ '/travel-tips/thailand/common-scams-in-thailand/' | relative_url }}">Scams to avoid</a></li>
+    </ul>
+  </div>
+</section>
 
 {% include ad-slot.html slot="" label="Ad: homepage" %}
 
 {%- assign latest = site.guides | sort: "last_updated" | reverse -%}
-<div class="section-head">
-  <h2>Latest guides</h2>
-  <a href="{{ '/destinations/thailand/' | relative_url }}">All Thailand guides &rarr;</a>
-</div>
-<div class="grid">
-  {% for g in latest limit: 6 %}{% include guide-card.html guide=g %}{% endfor %}
-</div>
+<section class="section" data-reveal>
+  <div class="section-head">
+    <h2 class="section-title">Latest <em>guides</em></h2>
+    <a href="{{ '/destinations/thailand/' | relative_url }}">All Thailand guides &rarr;</a>
+  </div>
+  <div class="grid" data-stagger>
+    {% for g in latest limit: 6 %}{% include guide-card.html guide=g %}{% endfor %}
+  </div>
+</section>
 
-<h2>Countries</h2>
-<p>We add one country at a time and go deep on each.</p>
-<div class="grid">
-  {% for c in site.data.countries %}
-    {% if c.status == "live" %}
-    <a class="card" href="{{ '/destinations/' | append: c.slug | append: '/' | relative_url }}">
-      <span class="tag">Live now</span>
-      <h3>{{ c.flag }} {{ c.name }}</h3>
-      <p>{{ c.blurb }}</p>
-    </a>
-    {% else %}
-    <div class="card planned">
-      <span class="tag">Coming soon</span>
-      <h3>{{ c.flag }} {{ c.name }}</h3>
-      <p>{{ c.blurb }}</p>
-    </div>
-    {% endif %}
-  {% endfor %}
-</div>
+<section class="section" data-reveal>
+  <h2 class="section-title">Countries, <em>one at a time</em></h2>
+  <p class="section-sub">We go deep on each country before adding the next.</p>
+  <div class="grid" data-stagger>
+    {% for c in site.data.countries %}
+      {% if c.status == "live" %}
+      <a class="card" href="{{ '/destinations/' | append: c.slug | append: '/' | relative_url }}">
+        <span class="tag">Live now</span>
+        <h3>{{ c.flag }} {{ c.name }}</h3>
+        <p>{{ c.blurb }}</p>
+      </a>
+      {% else %}
+      <div class="card planned">
+        <span class="tag">Coming soon</span>
+        <h3>{{ c.flag }} {{ c.name }}</h3>
+        <p>{{ c.blurb }}</p>
+      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" data-reveal>
+  <h2 class="section-title">How we <em>research</em></h2>
+  <p class="section-sub">Our guides are built from official and operator sources, not guesswork.</p>
+  <div class="trust" data-stagger>
+    <div><span class="em" aria-hidden="true">🔎</span><h3>Official sources first</h3><p>Prices, visa rules and safety advice are cross-checked against official and operator sources.</p></div>
+    <div><span class="em" aria-hidden="true">🗓️</span><h3>Dated and re-checked</h3><p>Every guide shows when it was last updated, so you know how current it is.</p></div>
+    <div><span class="em" aria-hidden="true">🤝</span><h3>Honest about earning</h3><p>Some links are affiliate links. They never change what we recommend. <a href="{{ '/affiliate-disclosure/' | relative_url }}">Read how</a>.</p></div>
+  </div>
+</section>
