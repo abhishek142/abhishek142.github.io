@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manifest Karo: Free 3-6-9 Method, 21-Day Manifestation Tracker and Daily Affirmations</title>
+<meta name="description" content="Free manifestation tools: 3-6-9 method table, 21-day tracker, affirmations, gratitude journal and vision board. Create a free account to save your daily practice.">
+<meta name="theme-color" content="#0b3f3d">
+<!-- NOINDEX: keeps Google from listing the site while it is still in preview mode. DELETE this line when Firebase is connected and you are ready to launch. -->
+<meta name="robots" content="noindex, nofollow">
+
+<!-- SEO: these URLs assume the site lives at abhishek142.github.io/manifest-karo/. Change them if you move it to your own domain. -->
+<link rel="canonical" href="https://abhishek142.github.io/manifest-karo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Manifest Karo">
+<meta property="og:title" content="Manifest Karo: Free 3-6-9 Method and 21-Day Manifestation Tracker">
+<meta property="og:description" content="Practice manifestation daily with a 3-6-9 table, 21-day tracker, affirmations, gratitude journal and vision board. Free to join. Your entries are saved privately to your account.">
+<meta property="og:url" content="https://abhishek142.github.io/manifest-karo/">
+<meta property="og:image" content="https://abhishek142.github.io/manifest-karo/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Manifest Karo: Free Manifestation Tools">
+<meta name="twitter:description" content="3-6-9 method, 21-day tracker, affirmations, gratitude journal and vision board. Free and private.">
+<meta name="twitter:image" content="https://abhishek142.github.io/manifest-karo/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b3f3d'/%3E%3Cpath d='M32 9l6 17 17 6-17 6-6 17-6-17-17-6 17-6z' fill='%23f0be4d'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Manifest Karo",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+      "description": "Free manifestation tools: 3-6-9 method table, 21-day tracker, affirmations, gratitude journal and vision board."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is manifestation?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Manifestation is the practice of focusing your attention and intention on a specific goal, then taking steady action toward it. Treat it as a mindset and focus habit, not a guarantee. It works best when paired with real-world steps." } },
+        { "@type": "Question", "name": "What is the 3-6-9 manifestation method?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The 3-6-9 method is a writing routine. You write one desire 3 times in the morning, 6 times in the afternoon and 9 times at night. It is often linked to Nikola Tesla's interest in the numbers 3, 6 and 9, but there is no record that he taught it. Use it as a focus routine." } },
+        { "@type": "Question", "name": "What is the 21-day manifestation method?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You commit to one desire and practise a small daily ritual for 21 days, ticking off each day. The 21-day figure is popular lore. Habit research shows the time needed varies by person, so treat 21 days as a starting commitment." } },
+        { "@type": "Question", "name": "Is Manifest Karo free and do I need an account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Manifest Karo is free. You create a free account with your email or Google so your daily practice is saved and follows you to any device. The public pages stay open to everyone." } },
+        { "@type": "Question", "name": "Where is my data stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Your entries are saved to your private account with Google Firebase, and rules allow only you to read them. Your email is used only to sign you in. You can delete your account and all of its data from the account menu." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* ===== DESIGN TOKENS =====
+   Lagoon teal + marigold on a mint-mist background. Edit colours here. */
+:root{
+  --bg:#e8f3ef; --bg-glow1:#bfe3d8; --bg-glow2:#f6e7bd;
+  --surface:#ffffff; --surface2:#f1f8f5; --ink:#10302f; --muted:#4d6b67; --line:#d0e2dd;
+  --accent:#0f6f68; --accent-ink:#ffffff; --accent-soft:#d3ebe5;
+  --gold:#c98a12; --gold-soft:#fbefcf;
+  --hero1:#0b3f3d; --hero2:#1f7c6e; --hero-ink:#f2fbf8;
+  --shadow:0 14px 34px -16px rgba(16,48,47,.35);
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --r:20px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#071617; --bg-glow1:#0f3a3a; --bg-glow2:#2a2411;
+    --surface:#0f2a2c; --surface2:#133336; --ink:#e3f1ee; --muted:#94b4ae; --line:#1f4446;
+    --accent:#4fd1b5; --accent-ink:#052420; --accent-soft:#16413e;
+    --gold:#f0be4d; --gold-soft:#3a3016;
+    --hero1:#0c3b3a; --hero2:#165c53;
+    --shadow:0 14px 34px -16px rgba(0,0,0,.7);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#071617; --bg-glow1:#0f3a3a; --bg-glow2:#2a2411;
+  --surface:#0f2a2c; --surface2:#133336; --ink:#e3f1ee; --muted:#94b4ae; --line:#1f4446;
+  --accent:#4fd1b5; --accent-ink:#052420; --accent-soft:#16413e;
+  --gold:#f0be4d; --gold-soft:#3a3016;
+  --hero1:#0c3b3a; --hero2:#165c53;
+  --shadow:0 14px 34px -16px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;padding-bottom:92px;min-height:100vh;position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 40% at 12% 0%,var(--bg-glow1),transparent 70%),radial-gradient(50% 35% at 100% 18%,var(--bg-glow2),transparent 70%)}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(100% - 32px,880px);margin-inline:auto}
+
+/* ===== HEADER ===== */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:1.35rem;text-decoration:none;color:var(--ink)}
+.brand svg{width:34px;height:34px}
+.top nav{display:none;gap:18px;font-size:.92rem;font-weight:600}
+.top nav a{color:var(--muted);text-decoration:none}
+.top nav a:hover{color:var(--accent)}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.icon-btn svg{width:20px;height:20px}
+.icon-btn .i-sun{display:none}
+:root[data-theme="dark"] .icon-btn .i-sun{display:block}
+:root[data-theme="dark"] .icon-btn .i-moon{display:none}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .icon-btn .i-sun{display:block}
+  :root:not([data-theme="light"]) .icon-btn .i-moon{display:none}
+}
+@media(min-width:860px){.top nav{display:flex}}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;border-radius:28px;padding:28px 22px 22px;color:var(--hero-ink);margin-top:8px;
+  background:radial-gradient(70% 90% at 90% 0%,rgba(240,190,77,.38),transparent 60%),linear-gradient(140deg,var(--hero1),var(--hero2));box-shadow:var(--shadow)}
+.hero .hello{font-size:.9rem;opacity:.85;font-weight:500}
+.hero h1{font-size:clamp(1.9rem,6vw,2.9rem);margin:6px 0 8px;max-width:16ch}
+.hero p.sub{max-width:46ch;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.chip b{color:#ffd978;font-weight:700}
+.moon{position:absolute;right:-26px;top:-26px;width:140px;height:140px;opacity:.18}
+
+/* ===== TAB BAR (bottom on mobile, pill row on desktop) ===== */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;
+  background:color-mix(in srgb,var(--surface) 90%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px 6px;border-radius:14px;color:var(--muted);text-decoration:none;font-size:.7rem;font-weight:700;letter-spacing:.01em}
+.tabbar svg{width:22px;height:22px}
+.tabbar a[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
+@media(min-width:860px){
+  .tabbar{position:sticky;top:12px;bottom:auto;left:auto;right:auto;margin:20px auto 26px;max-width:640px;border:1px solid var(--line);border-radius:22px;padding:6px;box-shadow:var(--shadow)}
+  .tabbar a{flex-direction:row;justify-content:center;gap:8px;font-size:.9rem;padding:10px 8px}
+  body{padding-bottom:40px}
+}
+
+/* ===== SHARED COMPONENTS ===== */
+.view[hidden]{display:none}
+.view{display:grid;gap:18px}
+.view-head{padding:6px 2px 0}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.view-head h2{font-size:clamp(1.6rem,5vw,2.2rem);margin:4px 0 6px}
+.lede{color:var(--muted);max-width:60ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.grid2{display:grid;gap:18px}
+@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr}}
+label.fl{display:block;font-weight:700;font-size:.85rem;margin-bottom:6px;color:var(--muted)}
+input[type=text],input[type=email],select,textarea{width:100%;border:1.5px solid var(--line);background:var(--surface2);border-radius:14px;padding:12px 14px;min-height:46px}
+textarea{resize:vertical;min-height:84px}
+input::placeholder,textarea::placeholder{color:color-mix(in srgb,var(--muted) 75%,transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font-weight:700;cursor:pointer;text-decoration:none;transition:transform .15s ease,filter .15s ease}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.gold{background:var(--gold);color:#1d1503}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.small{min-height:38px;padding:0 14px;font-size:.88rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row.between{justify-content:space-between}
+.muted{color:var(--muted)}
+.small{font-size:.86rem}
+.demo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--gold-soft);border:1px dashed var(--gold);border-radius:16px;padding:10px 14px;font-size:.88rem}
+.demo[hidden]{display:none}
+.bar{height:10px;border-radius:999px;background:var(--accent-soft);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--accent),var(--gold));transition:width .4s ease}
+.empty{padding:22px;text-align:center;color:var(--muted);border:1.5px dashed var(--line);border-radius:16px}
+
+/* ===== 3-6-9 TABLE ===== */
+.table-wrap{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+table.t369{width:100%;border-collapse:collapse}
+.t369 th{text-align:left;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--surface2);padding:10px 14px}
+.t369 td{padding:14px;border-top:1px solid var(--line);vertical-align:top}
+.t369 td:first-child{width:36%;min-width:112px}
+.t369 .when{font-family:var(--display);font-weight:600;font-size:1.1rem}
+.t369 .times{font-size:.82rem;color:var(--muted)}
+.t369 .count{display:inline-block;margin-top:6px;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.t369 tr.done .count{background:var(--gold);color:#1d1503}
+.echo{font-size:.86rem;color:var(--muted);font-style:italic;margin-bottom:10px;overflow-wrap:anywhere}
+.ticks{display:flex;flex-wrap:wrap;gap:8px}
+.tick{position:relative;display:inline-flex}
+.tick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tick span{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:var(--surface2);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--muted);transition:background .15s,transform .15s}
+.tick span::before{content:attr(data-n)}
+.tick input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:scale(1.04)}
+.tick input:checked + span::before{content:"\2713"}
+.tick input:focus-visible + span{outline:3px solid var(--gold);outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stat{background:var(--surface2);border-radius:14px;padding:12px 8px;text-align:center}
+.stat b{display:block;font-family:var(--display);font-size:1.7rem;line-height:1.1}
+.stat span{font-size:.76rem;color:var(--muted);font-weight:600}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.wd{display:grid;gap:6px;justify-items:center;font-size:.75rem;font-weight:700;color:var(--muted)}
+.wd i{width:100%;max-width:38px;aspect-ratio:1;border-radius:50%;border:1.5px solid var(--line);display:block;background:var(--surface2)}
+.wd i.full{background:var(--gold);border-color:var(--gold)}
+.wd i.part{background:conic-gradient(var(--accent) var(--p,0%),var(--surface2) 0);border-color:var(--accent)}
+.wd.today{color:var(--accent)}
+
+/* ===== 21 DAY GRID ===== */
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:14px}
+.day{aspect-ratio:1;border-radius:14px;border:1.5px solid var(--line);background:var(--surface2);cursor:pointer;display:grid;place-items:center;font-weight:700;color:var(--muted);position:relative;padding:0;transition:transform .15s}
+.day:hover{transform:translateY(-2px)}
+.day[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.day[aria-pressed="true"]::after{content:"\2713";position:absolute;right:5px;top:2px;font-size:.7rem;color:#ffd978}
+.day.next{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 35%,transparent)}
+.prompt{background:linear-gradient(140deg,var(--hero1),var(--hero2));color:var(--hero-ink);border-radius:var(--r);padding:20px}
+.prompt .eyebrow{color:#ffd978}
+.prompt p.q{font-family:var(--display);font-size:1.35rem;margin:6px 0 14px;line-height:1.3}
+
+/* ===== AFFIRMATIONS ===== */
+.today-aff{text-align:center;padding:30px 22px;border-radius:var(--r);color:var(--hero-ink);background:radial-gradient(60% 80% at 20% 0%,rgba(240,190,77,.35),transparent 60%),linear-gradient(150deg,var(--hero1),var(--hero2));box-shadow:var(--shadow)}
+.today-aff .eyebrow{color:#ffd978}
+.today-aff blockquote{margin:10px auto 16px;font-family:var(--display);font-size:clamp(1.35rem,4.6vw,1.9rem);line-height:1.3;max-width:26ch}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.fchip{flex:0 0 auto;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:999px;font-weight:700;font-size:.88rem;cursor:pointer}
+.fchip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.alist{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.aitem{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.aitem p{font-size:1.02rem}
+.tag{--cc:var(--accent);display:inline-block;margin-top:6px;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cc);background:color-mix(in srgb,var(--cc) 14%,transparent);padding:3px 10px;border-radius:999px}
+[data-cat="money"]{--cc:#b7791f}[data-cat="love"]{--cc:#c2415c}[data-cat="health"]{--cc:#2f8a5a}
+[data-cat="career"]{--cc:#2b6cb0}[data-cat="confidence"]{--cc:#8a5cc7}[data-cat="travel"]{--cc:#0e8aa0}
+[data-cat="home"]{--cc:#b45a2a}[data-cat="growth"]{--cc:#5d7f1f}
+:root[data-theme="dark"] [data-cat="money"]{--cc:#f0be4d}:root[data-theme="dark"] [data-cat="love"]{--cc:#ff8aa5}:root[data-theme="dark"] [data-cat="health"]{--cc:#6ad69a}
+:root[data-theme="dark"] [data-cat="career"]{--cc:#6fb2f0}:root[data-theme="dark"] [data-cat="confidence"]{--cc:#c3a0f5}:root[data-theme="dark"] [data-cat="travel"]{--cc:#55d0e6}
+:root[data-theme="dark"] [data-cat="home"]{--cc:#ff9f6e}:root[data-theme="dark"] [data-cat="growth"]{--cc:#b4d65c}
+.x{border:0;background:transparent;color:var(--muted);cursor:pointer;width:34px;height:34px;border-radius:50%;flex:0 0 auto;font-size:1.2rem;line-height:1}
+.x:hover{background:var(--accent-soft);color:var(--ink)}
+
+/* ===== GRATITUDE ===== */
+.glines{display:grid;gap:10px;margin-top:10px}
+.gline{display:flex;gap:10px;align-items:center}
+.gline b{flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);font-family:var(--display)}
+.entries{display:grid;gap:12px}
+.entry{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.entry time{font-family:var(--display);font-weight:600}
+.entry ol{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.entry li{margin:2px 0;color:var(--ink)}
+
+/* ===== VISION BOARD ===== */
+.vform{display:grid;gap:10px}
+@media(min-width:640px){.vform{grid-template-columns:1fr 170px auto;align-items:end}}
+.vgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.vcard{--cc:var(--accent);position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:170px;padding:16px;border-radius:18px;border:1px solid var(--line);
+  background:linear-gradient(160deg,color-mix(in srgb,var(--cc) 16%,var(--surface)),var(--surface));box-shadow:var(--shadow)}
+.vcard p{font-family:var(--display);font-size:1.15rem;line-height:1.3}
+.vcard .tag{margin:0 0 8px}
+.vcard .acts{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.mbtn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 12px;font-weight:700;font-size:.82rem;cursor:pointer}
+.vcard.got{border-color:var(--gold)}
+.vcard.got p{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--gold) 70%,transparent)}
+.vcard.got .mbtn{background:var(--gold);border-color:var(--gold);color:#1d1503}
+.vcard.got::after{content:"Manifested";position:absolute;top:-9px;right:12px;background:var(--gold);color:#1d1503;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+
+/* ===== MONETISATION BLOCKS ===== */
+.aff{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.aff .art{width:84px;height:104px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(150deg,var(--hero1),var(--hero2));box-shadow:var(--shadow)}
+.aff .art svg{width:38px;height:38px}
+.aff .eyebrow{color:var(--gold)}
+.aff h3{font-size:1.1rem;margin:2px 0 4px}
+.aff p{font-size:.92rem;color:var(--muted)}
+.aff .btn{margin-top:10px}
+.disc{display:block;margin-top:8px;font-size:.76rem;color:var(--muted)}
+.section{margin-top:44px;display:grid;gap:16px}
+.section h2{font-size:clamp(1.5rem,4.5vw,2rem)}
+.free{border-radius:28px;padding:26px 22px;color:var(--hero-ink);background:radial-gradient(70% 100% at 100% 0%,rgba(240,190,77,.4),transparent 60%),linear-gradient(140deg,var(--hero1),var(--hero2));box-shadow:var(--shadow);display:grid;gap:16px}
+.free .eyebrow{color:#ffd978}
+.free h2{max-width:20ch}
+.free form{display:grid;gap:10px}
+@media(min-width:640px){.free form{grid-template-columns:1fr auto}}
+.free input[type=email]{background:rgba(255,255,255,.95);color:#10302f;border-color:transparent}
+.free .note{font-size:.82rem;opacity:.85}
+.free .ok{font-weight:700;color:#ffd978}
+.shop{display:grid;gap:14px}
+@media(min-width:760px){.shop{grid-template-columns:repeat(3,1fr)}}
+.prod{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
+.prod .cover{aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;color:#fff;position:relative;overflow:hidden}
+.prod:nth-child(1) .cover{background:linear-gradient(140deg,#0b3f3d,#2a8c7a)}
+.prod:nth-child(2) .cover{background:linear-gradient(140deg,#7a5410,#e0a526)}
+.prod:nth-child(3) .cover{background:linear-gradient(140deg,#14505a,#4fb7c4)}
+.prod .cover svg{width:56px;height:56px;opacity:.95}
+.prod .cover em{position:absolute;left:10px;bottom:8px;font-size:.7rem;font-style:normal;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.28);padding:3px 9px;border-radius:999px}
+.prod h3{font-size:1.15rem}
+.prod ul{margin:0;padding-left:18px;color:var(--muted);font-size:.9rem}
+.prod .price{font-family:var(--display);font-size:1.4rem;font-weight:700;margin-top:auto}
+.ad-slot{text-align:center;min-height:90px}
+.about p{color:var(--muted);max-width:68ch}
+.about p + p{margin-top:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 16px}
+details + details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--accent)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 0 16px;color:var(--muted)}
+footer{margin-top:50px;padding:26px 0 10px;border-top:1px solid var(--line);display:grid;gap:10px;font-size:.88rem;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer a{color:var(--muted)}
+.priv{display:flex;gap:8px;align-items:flex-start;color:var(--ink);font-weight:600}
+.priv svg{flex:0 0 18px;width:18px;height:18px;margin-top:3px;color:var(--accent)}
+
+/* ===== TOAST + CELEBRATION ===== */
+#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;font-size:.9rem;z-index:60;transition:opacity .25s,transform .25s;max-width:calc(100% - 32px);text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.overlay{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(5,25,24,.72);padding:20px}
+.overlay[hidden]{display:none}
+.overlay .box{position:relative;z-index:2;background:var(--surface);border-radius:28px;padding:30px 24px;text-align:center;max-width:420px;box-shadow:var(--shadow)}
+.overlay h2{font-size:2rem;margin-bottom:8px}
+.overlay p{color:var(--muted);margin-bottom:18px}
+.confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.confetti i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+
+/* ===== ACCOUNTS ===== */
+.hdr-r{display:flex;align-items:center;gap:10px}
+.sync{font-size:.74rem;font-weight:700;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.sync[hidden],#loginTopBtn[hidden],.avatar[hidden]{display:none}
+.avatar{width:42px;height:42px;border-radius:50%;border:0;background:var(--gold);color:#1d1503;font-weight:800;font-size:1rem;cursor:pointer;text-transform:uppercase}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.cta[hidden],.chips[hidden],#authSec[hidden],#app[hidden]{display:none}
+.authsec{margin-top:22px}
+.authgrid{display:grid;gap:18px}
+@media(min-width:800px){.authgrid{grid-template-columns:1fr 1fr;align-items:center}}
+.authpitch h2{font-size:clamp(1.6rem,5vw,2.3rem);margin:4px 0 12px}
+.perks{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:var(--muted)}
+.perks li{display:flex;gap:10px}
+.perks li::before{content:"\2713";flex:0 0 24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.authcard{display:grid;gap:12px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--surface2);border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;border-radius:999px;min-height:40px;font-weight:700;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer}
+.gbtn svg{width:18px;height:18px}
+.or{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.8rem}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--muted)}
+.consent input{width:20px;height:20px;margin-top:2px;flex:0 0 20px;accent-color:var(--accent)}
+.consent[hidden]{display:none}
+.autherr{min-height:1.2em;font-size:.88rem;font-weight:600;color:#b4233c}
+:root[data-theme="dark"] .autherr{color:#ff8aa5}
+.linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;text-align:left;font-size:.88rem}
+.pvnote{background:var(--gold-soft);border:1px dashed var(--gold);border-radius:14px;padding:10px 14px;font-size:.84rem}
+.pvnote[hidden]{display:none}
+.about h3{font-size:1.1rem;margin-top:14px}
+.about ul{color:var(--muted);margin:6px 0 0;padding-left:20px;max-width:68ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Manifest Karo home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0b3f3d"/><path d="M32 9l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#f0be4d"/></svg>
+      Manifest Karo
+    </a>
+    <nav aria-label="Site sections">
+      <a href="#printable">Free printable</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="hdr-r"><span class="sync" id="syncPill" hidden></span><button class="btn small ghost" id="loginTopBtn" type="button" data-auth="login" hidden>Log in</button><button class="avatar" id="userBtn" type="button" hidden aria-label="Open account menu"></button>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch between light and dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <svg class="moon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff"/></svg>
+      <p class="hello" id="hello">Welcome back</p>
+      <h1 id="heroTitle">Manifest it, one ritual a day.</h1>
+      <p class="sub" id="heroSub">Create a free account to save your daily 3-6-9, 21-day streak, affirmations, gratitude and vision board on every device.</p>
+      <div class="cta" id="heroCta"><button class="btn gold" type="button" data-auth="signup">Create free account</button><button class="btn ghost" type="button" data-auth="login" style="color:#fff;border-color:rgba(255,255,255,.4)">Log in</button></div>
+      <div class="chips" id="heroChips" aria-live="polite" hidden>
+        <span class="chip">3-6-9 streak <b id="chipStreak">0</b></span>
+        <span class="chip">21 days <b id="chipDays">0/21</b></span>
+        <span class="chip">Gratitude entries <b id="chipGrat">0</b></span>
+      </div>
+    </section>
+
+
+    <!-- ============ SIGN UP / LOG IN (shown when logged out) ============ -->
+    <section class="authsec" id="authSec" aria-labelledby="hAuth" hidden>
+      <div class="authgrid">
+        <div class="authpitch">
+          <p class="eyebrow">Free account</p>
+          <h2 id="hAuth">Save your practice. Show up daily.</h2>
+          <ul class="perks">
+            <li>Your 3-6-9 table, 21-day streak, affirmations, gratitude entries and vision board are saved to your account.</li>
+            <li>Pick up where you left off on your phone or laptop.</li>
+            <li>Free to join. Only you can read your entries.</li>
+          </ul>
+        </div>
+        <form class="card authcard" id="authForm" novalidate>
+          <div class="seg" role="group" aria-label="Account mode">
+            <button type="button" id="modeSignup" data-mode="signup" aria-pressed="true">Create account</button>
+            <button type="button" id="modeLogin" data-mode="login" aria-pressed="false">Log in</button>
+          </div>
+          <button type="button" class="gbtn" id="googleBtn"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.5 5.4 2.6 13.3l7.8 6.1C12.3 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.4 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.8-6.1C1 16.5 0 20.1 0 24s1 7.5 2.6 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.2 0 11.4-2 15.2-5.5l-7.5-5.8c-2.1 1.4-4.7 2.3-7.7 2.3-6.3 0-11.7-4.1-13.6-9.9l-7.8 6.1C6.5 42.6 14.6 48 24 48z"/></svg>Continue with Google</button>
+          <div class="or">or use your email</div>
+          <div><label class="fl" for="authEmail">Email</label><input type="email" id="authEmail" autocomplete="email" placeholder="you@example.com" required></div>
+          <div><label class="fl" for="authPw">Password (6 or more characters)</label><input type="password" id="authPw" autocomplete="new-password" minlength="6" placeholder="Your password" required></div>
+          <label class="consent" id="consentRow"><input type="checkbox" id="authConsent"><span>I agree to the <a href="#privacy">privacy policy</a> and to saving my entries to my account.</span></label>
+          <p class="autherr" id="authErr" role="alert"></p>
+          <button class="btn" type="submit" id="authSubmit">Create free account</button>
+          <button type="button" class="linkbtn" id="forgotBtn" hidden>Forgot your password?</button>
+          <p class="pvnote" id="previewNote" hidden><b>Preview mode.</b> Accounts here are simulated on this device only. Add your Firebase settings in the CONFIG block to make them real.</p>
+        </form>
+      </div>
+    </section>
+
+    <div id="app" hidden>
+    <nav class="tabbar" id="tabbar" aria-label="Manifestation tools">
+      <a href="#369" data-tab="369"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>3-6-9</span></a>
+      <a href="#21-days" data-tab="21-days"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><span>21 Days</span></a>
+      <a href="#affirmations" data-tab="affirmations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg><span>Affirm</span></a>
+      <a href="#gratitude" data-tab="gratitude"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Gratitude</span></a>
+      <a href="#vision" data-tab="vision"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="9" rx="2"/><rect x="13.5" y="3.5" width="7" height="5" rx="2"/><rect x="3.5" y="15.5" width="7" height="5" rx="2"/><rect x="13.5" y="11.5" width="7" height="9" rx="2"/></svg><span>Vision</span></a>
+    </nav>
+
+    <div class="demo" id="demoBanner" style="margin-bottom:18px">
+      <span><b>Example content.</b> Everything below is sample data so you can see how it works. Edit it freely or start fresh.</span>
+      <button class="btn small ghost" id="freshBtn" type="button">Start fresh</button>
+    </div>
+
+    <!-- ============ 1. 3-6-9 ============ -->
+    <section class="view" id="view-369" data-view="369" aria-labelledby="h369">
+      <div class="view-head">
+        <p class="eyebrow">Daily ritual</p>
+        <h2 id="h369">The 3-6-9 method</h2>
+        <p class="lede">Write one desire 3 times in the morning, 6 times in the afternoon and 9 times at night. Tick each repetition as you write it.</p>
+      </div>
+      <div class="card">
+        <label class="fl" for="desire369">My desire, written in the present tense</label>
+        <input type="text" id="desire369" maxlength="140" placeholder="I am...">
+        <div class="table-wrap">
+          <table class="t369">
+            <caption class="sr">3-6-9 method daily checklist</caption>
+            <thead><tr><th scope="col">When</th><th scope="col">Write it and tick</th></tr></thead>
+            <tbody id="t369body"></tbody>
+          </table>
+        </div>
+        <div class="row between" style="margin-top:14px">
+          <span class="small muted" id="t369status"></span>
+          <button class="btn small ghost" type="button" data-action="clear369">Clear today's ticks</button>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <h3>Your streak</h3>
+          <div class="stats">
+            <div class="stat"><b id="s369streak">0</b><span>Day streak</span></div>
+            <div class="stat"><b id="s369total">0</b><span>Full days</span></div>
+            <div class="stat"><b id="s369today">0/18</b><span>Today</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Last 7 days</h3>
+          <div class="week" id="week369"></div>
+        </div>
+      </div>
+      <div data-aff="369"></div>
+    </section>
+
+    <!-- ============ 2. 21 DAYS ============ -->
+    <section class="view" id="view-21" data-view="21-days" aria-labelledby="h21" hidden>
+      <div class="view-head">
+        <p class="eyebrow">Commit for three weeks</p>
+        <h2 id="h21">21-day manifestation tracker</h2>
+        <p class="lede">Choose one intention, then show up for 21 days. Tap a day to check it off, or finish today's prompt below.</p>
+      </div>
+      <div class="card">
+        <label class="fl" for="goal21">My 21-day intention</label>
+        <input type="text" id="goal21" maxlength="140" placeholder="For the next 21 days I am...">
+        <div class="row between" style="margin-top:16px"><b id="p21text">0 of 21 days</b><span class="small muted" id="p21pct"></span></div>
+        <div class="bar" style="margin-top:8px"><i id="p21bar" style="width:0"></i></div>
+        <div class="days" id="days21"></div>
+      </div>
+      <div class="prompt" id="prompt21"></div>
+      <div data-aff="21-days"></div>
+    </section>
+
+    <!-- ============ 3. AFFIRMATIONS ============ -->
+    <section class="view" id="view-aff" data-view="affirmations" aria-labelledby="hAff" hidden>
+      <div class="view-head">
+        <p class="eyebrow">Say it, read it, believe it</p>
+        <h2 id="hAff">Affirmations board</h2>
+        <p class="lede">Read today's affirmation out loud, then browse by category or add your own.</p>
+      </div>
+      <div class="today-aff" id="todayAff"></div>
+      <div class="filters" id="affFilters" role="group" aria-label="Filter affirmations"></div>
+      <ul class="alist" id="affList"></ul>
+      <form class="card" id="affForm">
+        <h3>Add your own</h3>
+        <div class="grid2" style="margin-top:10px">
+          <div><label class="fl" for="affText">Your affirmation</label><input type="text" id="affText" maxlength="160" placeholder="I am..." required></div>
+          <div><label class="fl" for="affCat">Category</label>
+            <select id="affCat"><option value="money">Money</option><option value="love">Love</option><option value="health">Health</option><option value="career">Career</option><option value="confidence">Confidence</option></select></div>
+        </div>
+        <button class="btn" type="submit" style="margin-top:14px">Add to my board</button>
+      </form>
+      <div data-aff="affirmations"></div>
+    </section>
+
+    <!-- ============ 4. GRATITUDE ============ -->
+    <section class="view" id="view-grat" data-view="gratitude" aria-labelledby="hGrat" hidden>
+      <div class="view-head">
+        <p class="eyebrow">Three lines a day</p>
+        <h2 id="hGrat">Gratitude journal</h2>
+        <p class="lede">Name three things you are grateful for today. Small and specific works best.</p>
+      </div>
+      <div class="card">
+        <div class="row between"><h3 id="gToday"></h3><span class="small muted" id="gStatus">Saved on this device</span></div>
+        <div class="glines">
+          <div class="gline"><b>1</b><input type="text" id="g0" maxlength="160" placeholder="Today I am grateful for..." aria-label="Gratitude line 1"></div>
+          <div class="gline"><b>2</b><input type="text" id="g1" maxlength="160" placeholder="Something that made me smile..." aria-label="Gratitude line 2"></div>
+          <div class="gline"><b>3</b><input type="text" id="g2" maxlength="160" placeholder="A person I appreciate..." aria-label="Gratitude line 3"></div>
+        </div>
+      </div>
+      <div data-aff="gratitude"></div>
+      <div class="view-head"><h3 style="font-size:1.35rem">Past entries</h3></div>
+      <div class="entries" id="gEntries"></div>
+    </section>
+
+    <!-- ============ 5. VISION BOARD ============ -->
+    <section class="view" id="view-vision" data-view="vision" aria-labelledby="hVis" hidden>
+      <div class="view-head">
+        <p class="eyebrow">See it, then do it</p>
+        <h2 id="hVis">Vision board</h2>
+        <p class="lede">Add goals as cards. When one comes true, mark it as manifested.</p>
+      </div>
+      <form class="card vform" id="visForm">
+        <div><label class="fl" for="visText">A goal I am calling in</label><input type="text" id="visText" maxlength="120" placeholder="e.g. Take a solo trip to the mountains" required></div>
+        <div><label class="fl" for="visCat">Category</label>
+          <select id="visCat"><option value="career">Career</option><option value="money">Money</option><option value="health">Health</option><option value="love">Love</option><option value="travel">Travel</option><option value="home">Home</option><option value="growth">Growth</option></select></div>
+        <button class="btn" type="submit">Add goal</button>
+      </form>
+      <div class="row between"><b id="visCount"></b><div class="bar" style="width:min(220px,50%)"><i id="visBar" style="width:0"></i></div></div>
+      <div class="vgrid" id="vGrid"></div>
+      <div data-aff="vision"></div>
+    </section>
+
+    </div><!-- /#app -->
+
+    <!-- ===== GOOGLE ADSENSE SLOT (reserved) =====
+         Leave this hidden until AdSense approves your site. Then:
+         1. Add AdSense's <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> inside <head>.
+         2. Paste your ad unit's <ins class="adsbygoogle" ...></ins> and its push script inside the div below.
+         3. Delete the word "hidden" from the div. -->
+    <div class="ad-slot" id="ad-slot-1" hidden>
+      <!-- PASTE ADSENSE <ins> UNIT HERE -->
+    </div>
+
+    <!-- ============ FREE PRINTABLE ============ -->
+    <section class="section" id="printable" aria-labelledby="hFree">
+      <div class="free">
+        <div>
+          <p class="eyebrow">Free printable</p>
+          <h2 id="hFree">Get the free 21-day manifestation tracker (PDF)</h2>
+          <p style="margin-top:8px;opacity:.9;max-width:52ch">A clean one-page tracker with daily prompts. Print it, stick it on your wall and tick it off by hand.</p>
+        </div>
+        <!-- EMAIL FORM: replace the action URL below.
+             Mailchimp: Audience > Signup forms > Embedded forms. Copy the form's action="..." URL here.
+               Keep the input name="EMAIL". Also copy Mailchimp's hidden bot field (name starts with "b_") into the form.
+             Google Forms: open the form, "Get pre-filled link", use the .../formResponse URL as action,
+               and change the input name to the entry.XXXXXXXX id shown in that link. -->
+        <form id="freeForm" action="https://YOUR-MAILCHIMP-OR-GOOGLE-FORM-URL" method="post" target="_blank" novalidate>
+          <label class="sr" for="freeEmail">Email address</label>
+          <input type="email" id="freeEmail" name="EMAIL" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn gold" type="submit">Send me the PDF</button>
+          <!-- Mailchimp bot field goes here, hidden -->
+        </form>
+        <p class="note" id="freeMsg">No spam. Unsubscribe any time. Your email goes to my mailing list provider, not stored on this site.</p>
+      </div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section class="section" id="shop" aria-labelledby="hShop">
+      <div class="view-head" style="padding:0">
+        <p class="eyebrow">Digital products</p>
+        <h2 id="hShop">Shop the Manifest Karo printables</h2>
+        <p class="lede">Instant download. Print as many times as you like. Sample products and prices, replace with yours.</p>
+      </div>
+      <div class="shop" id="shopGrid"></div>
+    </section>
+
+    <!-- ============ ABOUT + FAQ ============ -->
+    <section class="section about" id="about" aria-labelledby="hAbout">
+      <h2 id="hAbout">About manifestation</h2>
+      <p>Manifestation is the practice of choosing what you want, keeping it in focus every day and then acting on it. The rituals here, the 3-6-9 method, the 21-day commitment, affirmations, gratitude and vision cards, all do the same job: they bring your attention back to your goal and turn a vague wish into small daily habits.</p>
+      <p>Manifest Karo is a free habit tool for reflection and motivation. It does not promise results, and it is not financial, medical or legal advice. The people who get the most from these practices pair them with real action.</p>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="hFaq">
+      <h2 id="hFaq">Frequently asked questions</h2>
+      <div>
+        <details><summary>What is manifestation?</summary><p>Manifestation is the practice of focusing your attention and intention on a specific goal, then taking steady action toward it. Treat it as a mindset and focus habit, not a guarantee. It works best when paired with real-world steps.</p></details>
+        <details><summary>What is the 3-6-9 manifestation method?</summary><p>The 3-6-9 method is a writing routine. You write one desire 3 times in the morning, 6 times in the afternoon and 9 times at night. It is often linked to Nikola Tesla's interest in the numbers 3, 6 and 9, but there is no record that he taught it. Use it as a focus routine.</p></details>
+        <details><summary>What is the 21-day manifestation method?</summary><p>You commit to one desire and practise a small daily ritual for 21 days, ticking off each day. The 21-day figure is popular lore. Habit research shows the time needed varies by person, so treat 21 days as a starting commitment.</p></details>
+        <details><summary>Is Manifest Karo free and do I need an account?</summary><p>Manifest Karo is free. You create a free account with your email or Google so your daily practice is saved and follows you to any device. The public pages stay open to everyone.</p></details>
+        <details><summary>Where is my data stored?</summary><p>Your entries are saved to your private account with Google Firebase, and rules allow only you to read them. Your email is used only to sign you in. You can delete your account and all of its data from the account menu.</p></details>
+      </div>
+    </section>
+
+    <section class="section about" id="privacy" aria-labelledby="hPriv">
+      <h2 id="hPriv">Privacy policy</h2>
+      <!-- TEMPLATE: review it, add your real contact email, and adjust it to your situation. It is not legal advice. -->
+      <p>Manifest Karo lets you create a free account so your entries are saved. This page explains what is stored and why.</p>
+      <h3>What we store</h3>
+      <ul>
+        <li>Your email address (or Google sign-in identity), used only to sign you in and to send password reset emails.</li>
+        <li>The entries you write: your desire, tick boxes, 21-day progress, affirmations, gratitude lines and vision goals.</li>
+      </ul>
+      <h3>Where it is stored</h3>
+      <p>Accounts and entries are stored with Google Firebase (Authentication and Cloud Firestore). Security rules allow only you to read and write your own entries. A copy is also kept in your browser so the site loads quickly.</p>
+      <h3>What we do not do</h3>
+      <p>We do not sell your data or share your entries with advertisers. Ads, if shown, and affiliate links may use cookies set by those partners on public pages.</p>
+      <h3>Your choices</h3>
+      <p>You can delete your account and all saved entries at any time from the account menu. For any other request, write to YOUR-EMAIL@example.com.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="priv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Privacy: your entries are saved to your private account and only you can read them. <a href="#privacy">Read the privacy policy</a>.</span></p>
+    <p>Some links on this site are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. Manifest Karo is for inspiration and habit-building, not professional advice.</p>
+    <nav aria-label="Footer"><a href="#privacy">Privacy</a><a href="#printable">Free printable</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+    <p>&copy; <span id="yr"></span> Manifest Karo</p>
+  </footer>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+
+<div class="overlay" id="acctDlg" hidden role="dialog" aria-modal="true" aria-labelledby="acctT">
+  <div class="box">
+    <h2 id="acctT" style="font-size:1.5rem">Your account</h2>
+    <p id="acctEmail" style="margin-bottom:14px"></p>
+    <div class="row" style="justify-content:center">
+      <button class="btn" type="button" id="logoutBtn">Log out</button>
+      <button class="btn ghost" type="button" id="closeAcct">Close</button>
+    </div>
+    <p class="small muted" id="acctMsg" style="margin:14px 0 8px"></p>
+    <button class="linkbtn" type="button" id="deleteBtn" style="color:#b4233c">Delete my account and all data</button>
+  </div>
+</div>
+
+<div class="overlay" id="celebrate" hidden role="dialog" aria-modal="true" aria-labelledby="celT">
+  <div class="confetti" id="confetti"></div>
+  <div class="box">
+    <h2 id="celT">You did it. 21 days.</h2>
+    <p>Three weeks of showing up for your intention. That consistency is the real win. Take a moment to notice what has shifted.</p>
+    <div class="row" style="justify-content:center">
+      <button class="btn gold" type="button" data-action="closeCel">Keep this board</button>
+      <button class="btn ghost" type="button" data-action="restart21">Start a new 21 days</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   EDIT YOUR LINKS HERE
+   Replace every https://YOUR-... value with your real link.
+   Affiliate links: paste the link from Amazon Associates, Impact, etc.
+   Shop links: paste your Gumroad or Instamojo product URLs.
+   ===================================================================== */
+const CONFIG = {
+  affiliates: {
+    "369": {
+      title: "A 3-6-9 manifestation notebook",
+      blurb: "A dedicated notebook makes the daily writing feel like a ritual.",
+      cta: "See it on Amazon",
+      url: "https://YOUR-AFFILIATE-LINK-369-NOTEBOOK",
+      icon: "pen"
+    },
+    "21-days": {
+      title: "A 21-day habit and manifestation planner",
+      blurb: "A printed planner next to your bed keeps the streak visible.",
+      cta: "See the planner",
+      url: "https://YOUR-AFFILIATE-LINK-21-DAY-PLANNER",
+      icon: "cal"
+    },
+    "affirmations": {
+      title: "Affirmation card deck",
+      blurb: "Pull one card each morning and read it aloud.",
+      cta: "See the deck",
+      url: "https://YOUR-AFFILIATE-LINK-AFFIRMATION-CARDS",
+      icon: "spark"
+    },
+    "gratitude": {
+      title: "Five-minute gratitude journal",
+      blurb: "Guided pages for the days you do not know what to write.",
+      cta: "See the journal",
+      url: "https://YOUR-AFFILIATE-LINK-GRATITUDE-JOURNAL",
+      icon: "heart"
+    },
+    "vision": {
+      title: "Vision board kit",
+      blurb: "Board, magazines, stickers and glue in one box. Make it physical.",
+      cta: "See the kit",
+      url: "https://YOUR-AFFILIATE-LINK-VISION-BOARD-KIT",
+      icon: "grid"
+    }
+  },
+  /* Firebase (free Spark plan). Paste your values from Project settings > Your apps > Web app.
+     While these still say YOUR-..., the site runs in preview mode with simulated accounts. */
+  firebase: {
+    apiKey: "YOUR-API-KEY",
+    authDomain: "YOUR-PROJECT-ID.firebaseapp.com",
+    projectId: "YOUR-PROJECT-ID",
+    appId: "YOUR-APP-ID"
+  },
+  shop: [
+    { name: "Manifestation Printable Pack", desc: "Trackers, 3-6-9 sheets and affirmation cards.", bullets: ["21-day tracker", "3-6-9 daily sheet", "30 affirmation cards"], price: "₹199", url: "https://YOUR-STORE.gumroad.com/l/printable-pack", tag: "PDF", icon: "cal" },
+    { name: "Worksheet Bundle", desc: "Guided prompts for clarity, limiting beliefs and action.", bullets: ["12 guided worksheets", "Weekly review page", "Goal breakdown sheet"], price: "₹299", url: "https://YOUR-STORE.gumroad.com/l/worksheet-bundle", tag: "PDF", icon: "pen" },
+    { name: "Vision Board Template", desc: "Print-ready boards in four layouts.", bullets: ["4 layouts, A4 and A3", "Category labels", "Editable in Canva"], price: "₹149", url: "https://YOUR-STORE.gumroad.com/l/vision-board-template", tag: "Template", icon: "grid" }
+  ]
+};
+/* ===================== end of link settings ===================== */
+
+(function(){
+"use strict";
+
+/* ---------- helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const dk=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fromKey=k=>{const p=k.split("-");return new Date(+p[0],+p[1]-1,+p[2])};
+const todayKey=()=>dk(new Date());
+const fill=(n,v)=>Array(n).fill(v);
+const uid=()=>Math.random().toString(36).slice(2,10);
+const LABEL={money:"Money",love:"Love",health:"Health",career:"Career",confidence:"Confidence",travel:"Travel",home:"Home",growth:"Growth"};
+
+const ICONS={
+  pen:'<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="M14 7l3 3"/>',
+  cal:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/>',
+  spark:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',
+  heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  grid:'<rect x="3.5" y="3.5" width="7" height="9" rx="2"/><rect x="13.5" y="3.5" width="7" height="5" rx="2"/><rect x="3.5" y="15.5" width="7" height="5" rx="2"/><rect x="13.5" y="11.5" width="7" height="9" rx="2"/>'
+};
+const icon=n=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';
+
+let toastTimer;
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2200)}
+
+/* ---------- content ---------- */
+const AFFS={
+  money:["Money flows to me easily and from many sources.","I am worthy of financial abundance.","I spend wisely and save with joy.","Opportunities to earn appear in my life every day.","I release fear around money and welcome security.","My income grows as the value I give grows."],
+  love:["I am loved exactly as I am.","I attract warm, honest and respectful relationships.","I give and receive love freely.","I am worthy of deep, lasting connection.","I forgive the past and open my heart.","Love surrounds me in small ways every day."],
+  health:["My body is strong and I treat it with care.","I choose food and movement that make me feel alive.","Each breath calms my mind and restores my energy.","I rest without guilt and wake up renewed.","I listen to what my body needs today.","I move toward balance in body and mind every day."],
+  career:["I do meaningful work that uses my best skills.","I am ready for the next level of my career.","Doors open for me at the right time.","I learn quickly and grow with every challenge.","My ideas are valued and I share them with confidence.","I attract clients, teammates and mentors who lift me up."],
+  confidence:["I trust myself to make good decisions.","I am enough, right now.","I speak up and my voice matters.","I handle challenges with calm and courage.","I am proud of how far I have come.","I take up space without apology."]
+};
+const BUILTIN=[];Object.keys(AFFS).forEach(c=>AFFS[c].forEach((t,i)=>BUILTIN.push({id:c+i,text:t,cat:c,builtin:true})));
+
+const PROMPTS=[
+ "Write your intention in one clear sentence.","Why does this matter to you? Write three reasons.","Describe an ordinary day when this is already true.","Name one doubt. Write the opposite as a belief.","Thank your future self for one thing, as if it has happened.",
+ "Take one small action toward it today.","Look back on week one. What did you notice?","Who do you become when this is yours? Write five traits.","List three signs you are already moving closer.","Write a letter from the version of you who has it.",
+ "Release one fear about getting what you want.","Tell one trusted person your intention.","Spend ten quiet minutes picturing the moment it arrives.","Halfway through week two. Adjust your plan if needed.","Do one thing today that the future you would do.",
+ "Write about a past win that started as a wish.","Clear one small thing that is in the way.","Say your intention out loud three times.","Write what you will do once it arrives.","Celebrate how consistent you have been.","Day 21. Write what has changed and your next step."
+];
+
+/* ---------- state ---------- */
+function blank(){return{demo:false,s369:{desire:"",days:{}},t21:{goal:"",done:fill(21,false)},custom:[],grat:{},vision:[]}}
+function seed(){
+  const t=new Date(),days={};
+  for(let i=1;i<=4;i++)days[dk(addDays(t,-i))]={m:fill(3,true),a:fill(6,true),n:fill(9,true)};
+  days[dk(t)]={m:fill(3,true),a:[true,true,false,false,false,false],n:fill(9,false)};
+  const grat={};
+  [["My morning walk, the sunrise was lovely.","A quiet cup of tea before work.","My sister called to check on me."],
+   ["A project I finished on time.","Good conversation with a friend.","Warm food and a comfortable bed."],
+   ["The kind message from a colleague.","Clean air after the rain.","Having a little time to read."],
+   ["Learning something new about my work.","A calm evening at home.","My health and a body that carries me."]]
+  .forEach((l,i)=>grat[dk(addDays(t,-(i+1)))]=l);
+  return{demo:true,
+    s369:{desire:"I am doing work I love and I am paid well for it.",days:days},
+    t21:{goal:"For the next 21 days I am confident, focused and open to new opportunities.",done:fill(8,true).concat(fill(13,false))},
+    custom:[{id:"c1",text:"Every step I take moves me closer to what I want.",cat:"confidence"}],
+    grat:grat,
+    vision:[
+      {id:"v1",text:"Land a role I love with a 20% raise",cat:"career",done:false},
+      {id:"v2",text:"Build a six-month emergency fund",cat:"money",done:false},
+      {id:"v3",text:"Run a 5K without stopping",cat:"health",done:false},
+      {id:"v4",text:"Take a solo trip to the mountains",cat:"travel",done:false},
+      {id:"v5",text:"Create a calm, bright home workspace",cat:"home",done:false},
+      {id:"v6",text:"Finish my first online course",cat:"growth",done:true}
+    ] };
+}
+
+/* ---------- theme (device only) ---------- */
+let THEME=null;try{THEME=localStorage.getItem("moonrise.theme")}catch(e){}
+function applyTheme(){const r=document.documentElement;if(THEME)r.setAttribute("data-theme",THEME);else r.removeAttribute("data-theme")}
+function isDark(){return THEME?THEME==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+$("#themeBtn").addEventListener("click",()=>{THEME=isDark()?"light":"dark";applyTheme();try{localStorage.setItem("moonrise.theme",THEME)}catch(e){}});
+
+/* ---------- accounts + storage ---------- */
+const FB=CONFIG.firebase||{};
+const LIVE=!!(FB.apiKey&&FB.projectId&&FB.apiKey.indexOf("YOUR-")===-1&&FB.projectId.indexOf("YOUR-")===-1);
+let fbAuth=null,fbDb=null,user=null,S=null,saveTimer=null,dirty=false,authMode="signup";
+const cacheKey=()=>"moonrise.v2."+user.uid;
+function cached(){try{return JSON.parse(localStorage.getItem(cacheKey()))}catch(e){return null}}
+function normalize(){
+  S.s369=S.s369||{desire:"",days:{}};S.s369.days=S.s369.days||{};
+  S.t21=S.t21||{goal:"",done:fill(21,false)};
+  if(!Array.isArray(S.t21.done)||S.t21.done.length!==21)S.t21.done=fill(21,false);
+  S.custom=Array.isArray(S.custom)?S.custom:[];S.grat=S.grat||{};S.vision=Array.isArray(S.vision)?S.vision:[];
+}
+function setSync(t){const p=$("#syncPill");p.hidden=!user;p.textContent=t}
+function save(){
+  if(!user||!S)return;
+  try{localStorage.setItem(cacheKey(),JSON.stringify(S))}catch(e){}
+  if(!LIVE){setSync("Saved (preview)");return}
+  dirty=true;setSync("Saving...");clearTimeout(saveTimer);saveTimer=setTimeout(flush,800);
+}
+function flush(){
+  if(!LIVE||!user||!dirty||!fbDb)return Promise.resolve();
+  dirty=false;
+  return fbDb.collection("users").doc(user.uid).set({data:JSON.stringify(S),updatedAt:Date.now()})
+    .then(()=>setSync("Saved to your account"))
+    .catch(()=>{dirty=true;setSync("Offline, will retry");clearTimeout(saveTimer);saveTimer=setTimeout(flush,8000)});
+}
+async function loadState(){
+  let raw=null;
+  if(LIVE){
+    try{const snap=await fbDb.collection("users").doc(user.uid).get();if(snap.exists)raw=JSON.parse(snap.data().data)}
+    catch(e){raw=cached();if(!raw)return false}
+  }else raw=cached();
+  S=(raw&&raw.s369)?raw:seed();normalize();
+  try{localStorage.setItem(cacheKey(),JSON.stringify(S))}catch(e){}
+  if(LIVE&&!(raw&&raw.s369)){dirty=true;flush()}
+  return true;
+}
+function showLoggedOut(){
+  $("#app").hidden=true;$("#authSec").hidden=false;$("#heroCta").hidden=false;$("#heroChips").hidden=true;
+  $("#loginTopBtn").hidden=false;$("#userBtn").hidden=true;$("#syncPill").hidden=true;$("#acctDlg").hidden=true;
+  $("#heroSub").textContent="Create a free account to save your daily 3-6-9, 21-day streak, affirmations, gratitude and vision board on every device.";
+  $("#previewNote").hidden=LIVE;
+}
+function showLoggedIn(){
+  $("#authSec").hidden=true;$("#heroCta").hidden=true;$("#heroChips").hidden=false;$("#app").hidden=false;
+  $("#loginTopBtn").hidden=true;const ub=$("#userBtn");ub.hidden=false;ub.textContent=(user.email||"?").charAt(0);
+  $("#heroSub").textContent="Choose a practice, tick it off, and come back tomorrow. Your progress is saved to your account.";
+  $("#demoBanner").hidden=!S.demo;
+  greet();renderAll();setSync(LIVE?"Saved to your account":"Saved (preview)");
+  const h=location.hash.slice(1);show(VIEWS[h]?h:"369",false);
+}
+async function onUser(u){
+  if(!u){user=null;S=null;showLoggedOut();return}
+  user=u;
+  if(!(await loadState())){user=null;showLoggedOut();$("#authErr").textContent="We could not load your data. Check your connection and try again.";return}
+  showLoggedIn();
+}
+function authMsg(e){
+  const m={"auth/email-already-in-use":"That email already has an account. Choose Log in.","auth/invalid-email":"Enter a valid email address.","auth/weak-password":"Use a password with at least 6 characters.","auth/user-not-found":"No account found for that email.","auth/wrong-password":"Wrong email or password.","auth/invalid-credential":"Wrong email or password.","auth/invalid-login-credentials":"Wrong email or password.","auth/too-many-requests":"Too many attempts. Wait a few minutes and try again.","auth/popup-closed-by-user":"The Google window was closed before finishing.","auth/network-request-failed":"No connection. Check your internet and try again.","auth/requires-recent-login":"For security, log out, log back in, then try again.","auth/unauthorized-domain":"This website address is not yet allowed in Firebase (Authentication > Settings > Authorized domains)."};
+  return m[e&&e.code]||"Something went wrong. Please try again.";
+}
+function demoLogin(email){
+  const uid="demo-"+email.toLowerCase().replace(/[^a-z0-9]/g,"_");
+  try{localStorage.setItem("moonrise.demoUser",JSON.stringify({uid:uid,email:email}))}catch(e){}
+  return onUser({uid:uid,email:email});
+}
+function setMode(m){
+  authMode=m;
+  $("#modeSignup").setAttribute("aria-pressed",m==="signup");$("#modeLogin").setAttribute("aria-pressed",m==="login");
+  $("#consentRow").hidden=m!=="signup";$("#forgotBtn").hidden=m!=="login";
+  $("#authSubmit").textContent=m==="signup"?"Create free account":"Log in";
+  $("#authPw").setAttribute("autocomplete",m==="signup"?"new-password":"current-password");
+  $("#authErr").textContent="";
+}
+$$("[data-mode]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-auth]");if(!a)return;
+  setMode(a.dataset.auth);
+  const sec=$("#authSec");if(!sec.hidden){sec.scrollIntoView({behavior:"smooth",block:"start"});setTimeout(()=>$("#authEmail").focus({preventScroll:true}),350)}
+});
+$("#authForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const email=$("#authEmail").value.trim(),pw=$("#authPw").value,err=$("#authErr"),btn=$("#authSubmit");
+  err.textContent="";
+  if(!/^\S+@\S+\.\S+$/.test(email)){err.textContent="Enter a valid email address.";return}
+  if(pw.length<6){err.textContent="Use a password with at least 6 characters.";return}
+  if(authMode==="signup"&&!$("#authConsent").checked){err.textContent="Please tick the box to agree to the privacy policy.";return}
+  btn.disabled=true;
+  try{
+    if(!LIVE)await demoLogin(email);
+    else if(authMode==="signup")await fbAuth.createUserWithEmailAndPassword(email,pw);
+    else await fbAuth.signInWithEmailAndPassword(email,pw);
+    $("#authPw").value="";
+  }catch(ex){err.textContent=authMsg(ex)}
+  btn.disabled=false;
+});
+$("#googleBtn").addEventListener("click",async()=>{
+  const err=$("#authErr");err.textContent="";
+  try{
+    if(!LIVE)await demoLogin("you@gmail.com");
+    else await fbAuth.signInWithPopup(new firebase.auth.GoogleAuthProvider());
+  }catch(ex){err.textContent=authMsg(ex)}
+});
+$("#forgotBtn").addEventListener("click",async()=>{
+  const email=$("#authEmail").value.trim(),err=$("#authErr");
+  if(!/^\S+@\S+\.\S+$/.test(email)){err.textContent="Type your email above, then tap Forgot your password.";return}
+  if(!LIVE){toast("Preview mode: no email is sent");return}
+  try{await fbAuth.sendPasswordResetEmail(email);err.textContent="";toast("Password reset email sent. Check your inbox.")}catch(ex){err.textContent=authMsg(ex)}
+});
+$("#userBtn").addEventListener("click",()=>{$("#acctEmail").textContent=user?user.email:"";$("#acctMsg").textContent="";$("#acctDlg").hidden=false;$("#logoutBtn").focus()});
+$("#closeAcct").addEventListener("click",()=>{$("#acctDlg").hidden=true});
+$("#logoutBtn").addEventListener("click",async()=>{
+  await flush();
+  if(LIVE){try{await fbAuth.signOut()}catch(e){}}
+  else{try{localStorage.removeItem("moonrise.demoUser")}catch(e){}onUser(null)}
+});
+let delArmed=false,delTimer;
+$("#deleteBtn").addEventListener("click",async e=>{
+  const b=e.currentTarget,msg=$("#acctMsg");
+  if(!delArmed){delArmed=true;b.textContent="Tap again to permanently delete everything";clearTimeout(delTimer);delTimer=setTimeout(()=>{delArmed=false;b.textContent="Delete my account and all data"},4000);return}
+  delArmed=false;b.textContent="Delete my account and all data";
+  try{
+    const uid=user.uid;
+    if(LIVE){clearTimeout(saveTimer);dirty=false;await fbDb.collection("users").doc(uid).delete();await fbAuth.currentUser.delete()}
+    try{localStorage.removeItem("moonrise.v2."+uid);localStorage.removeItem("moonrise.demoUser")}catch(x){}
+    if(!LIVE)onUser(null);
+    toast("Your account and data were deleted.");
+  }catch(ex){msg.textContent=authMsg(ex)}
+});
+window.addEventListener("pagehide",()=>{flush()});
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+async function bootAccounts(){
+  if(!LIVE){
+    let d=null;try{d=JSON.parse(localStorage.getItem("moonrise.demoUser"))}catch(e){}
+    onUser(d&&d.uid?d:null);return;
+  }
+  try{
+    const base="https://www.gstatic.com/firebasejs/10.12.2/";
+    await loadScript(base+"firebase-app-compat.js");
+    await Promise.all([loadScript(base+"firebase-auth-compat.js"),loadScript(base+"firebase-firestore-compat.js")]);
+    firebase.initializeApp(FB);fbAuth=firebase.auth();fbDb=firebase.firestore();
+    fbAuth.onAuthStateChanged(u=>onUser(u?{uid:u.uid,email:u.email||u.displayName||"account"}:null));
+  }catch(e){showLoggedOut();$("#authErr").textContent="Sign-in could not load. Check your connection and refresh."}
+}
+
+/* ---------- 3-6-9 ---------- */
+const ROWS=[["m","Morning",3],["a","Afternoon",6],["n","Night",9]];
+function dayRec(k){const d=S.s369.days;if(!d[k])d[k]={m:fill(3,false),a:fill(6,false),n:fill(9,false)};return d[k]}
+function counts(k){const r=S.s369.days[k];if(!r)return{m:0,a:0,n:0,t:0};const c=x=>x.filter(Boolean).length;const o={m:c(r.m),a:c(r.a),n:c(r.n)};o.t=o.m+o.a+o.n;return o}
+const isFull=k=>counts(k).t===18;
+function streak(){let d=new Date();if(!isFull(dk(d)))d=addDays(d,-1);let n=0;while(isFull(dk(d))){n++;d=addDays(d,-1)}return n}
+function render369(){
+  const k=todayKey(),rec=S.s369.days[k]||{m:fill(3,false),a:fill(6,false),n:fill(9,false)},c=counts(k);
+  const desire=S.s369.desire||"your desire";
+  $("#t369body").innerHTML=ROWS.map(([key,name,n])=>{
+    let ticks="";for(let i=0;i<n;i++)ticks+='<label class="tick"><input type="checkbox" data-row="'+key+'" data-i="'+i+'"'+(rec[key][i]?" checked":"")+' aria-label="'+name+' repetition '+(i+1)+'"><span data-n="'+(i+1)+'"></span></label>';
+    return '<tr class="'+(c[key]===n?"done":"")+'" id="row-'+key+'"><td><div class="when">'+name+'</div><div class="times">Write it '+n+' times</div><span class="count">'+c[key]+'/'+n+'</span></td><td><div class="echo">&ldquo;<span class="desire-echo">'+esc(desire)+'</span>&rdquo;</div><div class="ticks">'+ticks+'</div></td></tr>'}).join("");
+  $("#desire369").value=S.s369.desire||"";
+  updateStats369();
+}
+function updateStats369(){
+  const k=todayKey(),c=counts(k);
+  ROWS.forEach(([key,,n])=>{const tr=$("#row-"+key);if(tr){tr.classList.toggle("done",c[key]===n);$(".count",tr).textContent=c[key]+"/"+n}});
+  $("#s369streak").textContent=streak();
+  $("#s369total").textContent=Object.keys(S.s369.days).filter(isFull).length;
+  $("#s369today").textContent=c.t+"/18";
+  $("#t369status").textContent=c.t===18?"Today's 3-6-9 is complete. Well done.":(18-c.t)+" repetitions left today";
+  const wk=[];
+  for(let i=6;i>=0;i--){const d=addDays(new Date(),-i),kk=dk(d),cc=counts(kk).t;
+    wk.push('<div class="wd'+(i===0?" today":"")+'"><i class="'+(cc===18?"full":cc>0?"part":"")+'" style="--p:'+Math.round(cc/18*100)+'%" title="'+cc+'/18"></i>'+"SMTWTFS"[d.getDay()]+'</div>')}
+  $("#week369").innerHTML=wk.join("");
+  renderChips();
+}
+$("#t369body").addEventListener("change",e=>{
+  const el=e.target;if(!el.matches("input[type=checkbox]"))return;
+  const k=todayKey(),was=isFull(k),rec=dayRec(k);
+  rec[el.dataset.row][+el.dataset.i]=el.checked;save();updateStats369();
+  if(!was&&isFull(k))toast("3-6-9 complete for today. Streak: "+streak());
+});
+$("#desire369").addEventListener("input",e=>{
+  S.s369.desire=e.target.value;save();
+  $$(".desire-echo").forEach(n=>n.textContent=e.target.value||"your desire");
+});
+
+/* ---------- 21 days ---------- */
+function render21(){
+  const done=S.t21.done,n=done.filter(Boolean).length,next=done.indexOf(false);
+  $("#goal21").value=S.t21.goal||"";
+  $("#p21text").textContent=n+" of 21 days";
+  $("#p21pct").textContent=Math.round(n/21*100)+"% complete";
+  $("#p21bar").style.width=(n/21*100)+"%";
+  $("#days21").innerHTML=done.map((v,i)=>'<button type="button" class="day'+(i===next?" next":"")+'" data-day="'+i+'" aria-pressed="'+v+'" aria-label="Day '+(i+1)+(v?", done":"")+'">'+(i+1)+'</button>').join("");
+  const p=$("#prompt21");
+  if(next===-1){
+    p.innerHTML='<p class="eyebrow">All 21 days complete</p><p class="q">You finished the full 21 days. Start a new round when you are ready.</p><div class="row"><button class="btn gold" type="button" data-action="showCel">See the celebration</button><button class="btn ghost" type="button" data-action="restart21" style="color:#fff;border-color:rgba(255,255,255,.4)">Start a new 21 days</button></div>';
+  }else{
+    p.innerHTML='<p class="eyebrow">Day '+(next+1)+' prompt</p><p class="q">'+esc(PROMPTS[next])+'</p><button class="btn gold" type="button" data-action="doneDay">Mark day '+(next+1)+' done</button>';
+  }
+  renderChips();
+}
+function setDay(i,val){
+  const before=S.t21.done.every(Boolean);
+  S.t21.done[i]=val;save();render21();
+  if(!before&&S.t21.done.every(Boolean))celebrate();
+}
+$("#days21").addEventListener("click",e=>{const b=e.target.closest(".day");if(!b)return;const i=+b.dataset.day;setDay(i,!S.t21.done[i])});
+$("#goal21").addEventListener("input",e=>{S.t21.goal=e.target.value;save()});
+function celebrate(){
+  const box=$("#confetti");box.innerHTML="";
+  const cols=["#f0be4d","#4fd1b5","#ffffff","#e87d9a","#6fb2f0"];
+  for(let i=0;i<70;i++){const s=document.createElement("i");s.style.left=Math.random()*100+"%";s.style.background=cols[i%cols.length];s.style.animationDuration=(2.4+Math.random()*2.4)+"s";s.style.animationDelay=(Math.random()*1.2)+"s";box.appendChild(s)}
+  $("#celebrate").hidden=false;
+  const b=$("[data-action=closeCel]");if(b)b.focus();
+}
+
+/* ---------- affirmations ---------- */
+let affFilter="all",shuffleIdx=null;
+const allAff=()=>BUILTIN.concat(S.custom.map(c=>({id:c.id,text:c.text,cat:c.cat,builtin:false})));
+function renderAff(){
+  const all=allAff();
+  const epochDay=Math.floor(new Date(todayKey()+"T00:00:00").getTime()/86400000);
+  const idx=shuffleIdx!==null?shuffleIdx%all.length:epochDay%all.length;
+  const t=all[idx];
+  $("#todayAff").innerHTML='<p class="eyebrow">Today\'s affirmation</p><blockquote>'+esc(t.text)+'</blockquote><div class="row" style="justify-content:center"><span class="tag" data-cat="'+t.cat+'" style="background:rgba(255,255,255,.16);color:#fff;margin:0">'+LABEL[t.cat]+'</span><button class="btn gold small" type="button" data-action="shuffleAff">Show another</button></div>';
+  const cats=[["all","All"],["money","Money"],["love","Love"],["health","Health"],["career","Career"],["confidence","Confidence"],["mine","Mine"]];
+  $("#affFilters").innerHTML=cats.map(([k,l])=>'<button type="button" class="fchip" data-f="'+k+'" aria-pressed="'+(affFilter===k)+'">'+l+'</button>').join("");
+  const list=all.filter(a=>affFilter==="all"||(affFilter==="mine"?!a.builtin:a.cat===affFilter));
+  $("#affList").innerHTML=list.length?list.map(a=>'<li class="aitem" data-cat="'+a.cat+'"><div><p>'+esc(a.text)+'</p><span class="tag">'+LABEL[a.cat]+(a.builtin?"":" &middot; mine")+'</span></div>'+(a.builtin?"":'<button class="x" type="button" data-del-aff="'+a.id+'" aria-label="Delete this affirmation">&times;</button>')+'</li>').join(""):'<li class="empty">No affirmations here yet. Add your own below.</li>';
+}
+$("#affFilters").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;affFilter=b.dataset.f;renderAff()});
+$("#affList").addEventListener("click",e=>{const b=e.target.closest("[data-del-aff]");if(!b)return;S.custom=S.custom.filter(c=>c.id!==b.dataset.delAff);save();renderAff()});
+$("#affForm").addEventListener("submit",e=>{
+  e.preventDefault();const t=$("#affText").value.trim();if(!t)return;
+  S.custom.push({id:uid(),text:t,cat:$("#affCat").value});save();$("#affText").value="";affFilter="mine";renderAff();toast("Added to your board");
+});
+
+/* ---------- gratitude ---------- */
+function fmtDate(k,long){return fromKey(k).toLocaleDateString(undefined,long?{weekday:"long",day:"numeric",month:"long"}:{weekday:"short",day:"numeric",month:"short"})}
+function renderGrat(){
+  const k=todayKey(),cur=S.grat[k]||["","",""];
+  $("#gToday").textContent=fmtDate(k,true);
+  [0,1,2].forEach(i=>{const el=$("#g"+i);if(document.activeElement!==el)el.value=cur[i]||""});
+  renderGratList();renderChips();
+}
+function gratKeys(){return Object.keys(S.grat).filter(k=>(S.grat[k]||[]).some(x=>x&&x.trim()))}
+function renderGratList(){
+  const k=todayKey(),keys=gratKeys().filter(x=>x!==k).sort().reverse();
+  $("#gEntries").innerHTML=keys.length?keys.map(d=>'<article class="entry"><time datetime="'+d+'">'+fmtDate(d,true)+'</time><ol>'+S.grat[d].filter(x=>x&&x.trim()).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></article>').join(""):'<div class="empty">Your past entries will appear here after today.</div>';
+}
+[0,1,2].forEach(i=>$("#g"+i).addEventListener("input",()=>{
+  const k=todayKey();S.grat[k]=[0,1,2].map(j=>$("#g"+j).value);save();
+  $("#gStatus").textContent="Saved on this device";renderChips();
+}));
+
+/* ---------- vision ---------- */
+function renderVision(){
+  const v=S.vision,n=v.filter(x=>x.done).length;
+  $("#visCount").textContent=v.length?n+" of "+v.length+" manifested":"No goals yet";
+  $("#visBar").style.width=(v.length?n/v.length*100:0)+"%";
+  $("#vGrid").innerHTML=v.length?v.map(c=>'<article class="vcard'+(c.done?" got":"")+'" data-cat="'+c.cat+'"><div><span class="tag">'+(LABEL[c.cat]||c.cat)+'</span><p>'+esc(c.text)+'</p></div><div class="acts"><button class="mbtn" type="button" data-toggle-v="'+c.id+'" aria-pressed="'+!!c.done+'">'+(c.done?"Manifested":"Mark manifested")+'</button><button class="x" type="button" data-del-v="'+c.id+'" aria-label="Delete this goal">&times;</button></div></article>').join(""):'<div class="empty" style="grid-column:1/-1">Your board is empty. Add the first goal above.</div>';
+}
+$("#vGrid").addEventListener("click",e=>{
+  const t=e.target.closest("[data-toggle-v]"),d=e.target.closest("[data-del-v]");
+  if(t){const c=S.vision.find(x=>x.id===t.dataset.toggleV);if(c){c.done=!c.done;save();renderVision();if(c.done)toast("Manifested. Celebrate it.")}}
+  if(d){S.vision=S.vision.filter(x=>x.id!==d.dataset.delV);save();renderVision()}
+});
+$("#visForm").addEventListener("submit",e=>{
+  e.preventDefault();const t=$("#visText").value.trim();if(!t)return;
+  S.vision.unshift({id:uid(),text:t,cat:$("#visCat").value,done:false});save();$("#visText").value="";renderVision();
+});
+
+/* ---------- hero chips + greeting ---------- */
+function renderChips(){
+  $("#chipStreak").textContent=streak()+(streak()===1?" day":" days");
+  $("#chipDays").textContent=S.t21.done.filter(Boolean).length+"/21";
+  $("#chipGrat").textContent=gratKeys().length;
+}
+function greet(){
+  const h=new Date().getHours(),g=h<12?"Good morning":h<17?"Good afternoon":"Good evening";
+  $("#hello").textContent=g+" · "+fmtDate(todayKey(),true);
+}
+
+/* ---------- affiliate + shop render ---------- */
+function renderAff2(){
+  $$("[data-aff]").forEach(h=>{
+    const a=CONFIG.affiliates[h.dataset.aff];if(!a)return;
+    h.innerHTML='<aside class="aff" aria-label="Recommended product"><div class="art">'+icon(a.icon)+'</div><div><p class="eyebrow">Recommended</p><h3>'+esc(a.title)+'</h3><p>'+esc(a.blurb)+'</p><a class="btn small gold" href="'+esc(a.url)+'" target="_blank" rel="sponsored nofollow noopener">'+esc(a.cta)+'</a><span class="disc">Affiliate link: I may earn a small commission at no extra cost to you.</span></div></aside>';
+  });
+  $("#shopGrid").innerHTML=CONFIG.shop.map(p=>'<article class="prod"><div class="cover">'+icon(p.icon).replace("<svg","<svg stroke-width=\"1.4\"")+'<em>'+esc(p.tag)+'</em></div><h3>'+esc(p.name)+'</h3><p class="muted small">'+esc(p.desc)+'</p><ul>'+p.bullets.map(b=>'<li>'+esc(b)+'</li>').join("")+'</ul><div class="price">'+esc(p.price)+'</div><a class="btn" href="'+esc(p.url)+'" target="_blank" rel="noopener">Buy now</a></article>').join("");
+}
+
+/* ---------- email form ---------- */
+$("#freeForm").addEventListener("submit",e=>{
+  const f=e.currentTarget,msg=$("#freeMsg"),email=$("#freeEmail");
+  if(!email.value||!/^\S+@\S+\.\S+$/.test(email.value)){e.preventDefault();msg.textContent="Please enter a valid email address.";email.focus();return}
+  if((f.getAttribute("action")||"").indexOf("YOUR-")!==-1){e.preventDefault();msg.className="note ok";msg.textContent="Demo mode: connect your Mailchimp or Google Form URL in the form action to start collecting emails.";return}
+  msg.className="note ok";msg.textContent="Check your inbox. The PDF is on its way.";
+});
+
+/* ---------- actions ---------- */
+let freshArmed=false,freshTimer;
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-action]");if(!a)return;
+  const act=a.dataset.action;
+  if(act==="clear369"){S.s369.days[todayKey()]={m:fill(3,false),a:fill(6,false),n:fill(9,false)};save();render369()}
+  if(act==="doneDay"){const i=S.t21.done.indexOf(false);if(i>-1)setDay(i,true)}
+  if(act==="restart21"){S.t21.done=fill(21,false);save();$("#celebrate").hidden=true;render21()}
+  if(act==="closeCel")$("#celebrate").hidden=true;
+  if(act==="showCel")celebrate();
+  if(act==="shuffleAff"){shuffleIdx=Math.floor(Math.random()*allAff().length);renderAff()}
+});
+$("#freshBtn").addEventListener("click",e=>{
+  const b=e.currentTarget;
+  if(!freshArmed){freshArmed=true;b.textContent="Tap again to clear";clearTimeout(freshTimer);freshTimer=setTimeout(()=>{freshArmed=false;b.textContent="Start fresh"},3500);return}
+  S=blank();save();freshArmed=false;b.textContent="Start fresh";
+  $("#demoBanner").hidden=true;renderAll();toast("Fresh start. Everything is empty and yours.");
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#celebrate").hidden=true;$("#acctDlg").hidden=true}});
+
+/* ---------- tabs ---------- */
+const VIEWS={"369":"view-369","21-days":"view-21","affirmations":"view-aff","gratitude":"view-grat","vision":"view-vision"};
+function show(name,pushHash){
+  if(!VIEWS[name])name="369";
+  $$(".view").forEach(v=>v.hidden=v.dataset.view!==name);
+  $$("#tabbar a").forEach(a=>{if(a.dataset.tab===name)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  if(pushHash){try{history.replaceState(null,"","#"+name)}catch(e){try{location.hash=name}catch(_){}}}
+}
+$("#tabbar").addEventListener("click",e=>{
+  const a=e.target.closest("a[data-tab]");if(!a)return;
+  e.preventDefault();show(a.dataset.tab,true);
+  const bar=$("#tabbar");if(innerWidth>=860)window.scrollTo({top:Math.max(0,bar.offsetTop-12),behavior:"smooth"});
+});
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(VIEWS[h])show(h,false)});
+
+/* ---------- init ---------- */
+function renderAll(){render369();render21();renderAff();renderGrat();renderVision();renderChips()}
+applyTheme();greet();renderAff2();
+$("#yr").textContent=new Date().getFullYear();
+setMode("signup");
+bootAccounts();
+})();
+</script>
+</body>
+</html>
